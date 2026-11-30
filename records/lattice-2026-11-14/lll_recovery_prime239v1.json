@@ -1,0 +1,19 @@
+{
+ "run": "prime239v1",
+ "published_seed": "E43BB460F0B80CC0C0B075798E948060F8321B7D",
+ "published_index": 2185,
+ "anthropic_timestamp": 863711343,
+ "anthropic_timestamp_utc": "1997-05-15 15:49:03 UTC",
+ "seed_derives_published_b": true,
+ "recovery_seconds": 0.31,
+ "recovered": true,
+ "walkback_steps": 43681,
+ "walkback_initial_state": "0x337b306f330e",
+ "low16_is_0x330E": true,
+ "t_recovered": 863711343,
+ "timestamp_match": true,
+ "seed_positions_in_prefix": [
+  2185
+ ],
+ "position_match": true
+}

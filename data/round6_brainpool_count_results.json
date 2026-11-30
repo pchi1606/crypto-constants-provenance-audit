@@ -1,0 +1,62 @@
+{
+ "160": {
+  "arrivals_total": 76,
+  "arrivals_evaluated": 76,
+  "complete": true,
+  "prior_prime": 0,
+  "prior_composite": 75,
+  "prior_step9_pass": 0,
+  "prior_timeouts": 0,
+  "prior_errors": 0,
+  "final_published_pair_evaluated": true,
+  "final_N_equals_published_q": true,
+  "final_step9_pass": true,
+  "prior_prime_but_failed_other": [],
+  "prior_rejected_on_composite_order": 75
+ },
+ "192": {
+  "arrivals_total": 51,
+  "arrivals_evaluated": 51,
+  "complete": false,
+  "prior_prime": 0,
+  "prior_composite": 51,
+  "prior_step9_pass": 0,
+  "prior_timeouts": 0,
+  "prior_errors": 0,
+  "final_published_pair_evaluated": false,
+  "prior_prime_but_failed_other": [],
+  "prior_rejected_on_composite_order": 51
+ },
+ "224": {
+  "arrivals_total": 24,
+  "arrivals_evaluated": 24,
+  "complete": false,
+  "prior_prime": 0,
+  "prior_composite": 24,
+  "prior_step9_pass": 0,
+  "prior_timeouts": 0,
+  "prior_errors": 0,
+  "final_published_pair_evaluated": false,
+  "prior_prime_but_failed_other": [],
+  "prior_rejected_on_composite_order": 24
+ },
+ "256": {
+  "arrivals_evaluated": 12,
+  "arrivals_total": 12,
+  "prior_composite": 12,
+  "prior_prime": 0,
+  "prior_step9_pass": 0,
+  "prior_rejected_on_composite_order": 12,
+  "complete": false
+ },
+ "320": {
+  "arrivals_evaluated": 3,
+  "arrivals_total": 3,
+  "prior_composite": 3,
+  "prior_prime": 0,
+  "prior_step9_pass": 0,
+  "prior_rejected_on_composite_order": 3,
+  "complete": false
+ },
+ "_regenerated_note": "Regenerated 2026-11-23 (CiC fresh cycle, step S2/CF-05) from the deposited per-curve JSONL records data/round6_brainpool_count_{160,192,224,256,320}.jsonl: evaluated prior arrivals 75/51/24/12/3, total 165, all composite order, zero step-9 passes among prior arrivals. Supersedes the previous summary, whose 192/224 evaluated counts (20/5) were stale and which omitted curves 256/320."
+}

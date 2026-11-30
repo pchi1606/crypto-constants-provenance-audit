@@ -1,0 +1,11 @@
+{"run": "prime239v1", "n": 1969, "class": "checked", "ellcard": "883423532389192164791648750360308885024836547719726273336960788426510395", "viable_flip": false, "verified": true, "ellsea": null, "sea_agree": null, "disagree": false}
+{"run": "prime239v3", "n": 700, "class": "no-curve"}
+{"run": "P-224", "n": 4146, "class": "no-curve"}
+{"run": "P-224", "n": 3690, "class": "no-curve"}
+{"run": "prime239v1", "n": 2128, "class": "no-curve"}
+{"run": "P-224", "n": 2544, "class": "checked", "ellcard": "26959946667150639794667015087019638438892548336095724136083293089797", "viable_flip": false, "verified": true, "ellsea": null, "sea_agree": null, "disagree": false}
+{"run": "P-224", "n": 1125, "class": "checked", "ellcard": "26959946667150639794667015087019621244611532832195172738140920124661", "viable_flip": false, "verified": true, "ellsea": null, "sea_agree": null, "disagree": false}
+{"run": "prime239v2", "n": 531, "class": "no-curve"}
+{"run": "P-224", "n": 1912, "class": "no-curve"}
+{"run": "P-224", "n": 3162, "class": "no-curve"}
+{"run": "P-224", "n": 6964, "class": "checked", "ellcard": "26959946667150639794667015087019632700875294593613992864036979091288", "viable_flip": false, "verified": false, "ellsea": null, "sea_agree": null, "disagree": true}

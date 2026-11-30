@@ -1,0 +1,192 @@
+{
+ "control_P-256": {
+  "run": "P-256-CONTROL",
+  "published_seed": "C49D360886E704936A6678E1139D26B7819F7E90",
+  "published_index": 1842,
+  "anthropic_timestamp": 871696354,
+  "anthropic_timestamp_utc": "1997-08-16 01:52:34 UTC",
+  "seed_derives_published_b": true,
+  "recovery_seconds": 0.22,
+  "recovered": true,
+  "walkback_steps": 36821,
+  "walkback_initial_state": "0x33f507e2330e",
+  "low16_is_0x330E": true,
+  "t_recovered": 871696354,
+  "timestamp_match": true,
+  "seed_positions_in_prefix": [
+   1842
+  ],
+  "position_match": true
+ },
+ "P-192": {
+  "run": "P-192",
+  "published_seed": "3045AE6FC8422F64ED579528D38120EAE12196D5",
+  "published_index": 139,
+  "anthropic_timestamp": 863966734,
+  "anthropic_timestamp_utc": "1997-05-18 14:45:34 UTC",
+  "seed_derives_published_b": true,
+  "recovery_seconds": 0.29,
+  "recovered": true,
+  "walkback_steps": 2761,
+  "walkback_initial_state": "0x337f160e330e",
+  "low16_is_0x330E": true,
+  "t_recovered": 863966734,
+  "timestamp_match": true,
+  "seed_positions_in_prefix": [
+   139
+  ],
+  "position_match": true
+ },
+ "P-224": {
+  "run": "P-224",
+  "published_seed": "BD71344799D5C7FCDC45B59FA3B9AB8F6A948BC5",
+  "published_index": 7026,
+  "anthropic_timestamp": 891607927,
+  "anthropic_timestamp_utc": "1998-04-03 12:52:07 UTC",
+  "seed_derives_published_b": true,
+  "recovery_seconds": 0.41,
+  "recovered": true,
+  "walkback_steps": 140501,
+  "walkback_initial_state": "0x3524db77330e",
+  "low16_is_0x330E": true,
+  "t_recovered": 891607927,
+  "timestamp_match": true,
+  "seed_positions_in_prefix": [
+   7026
+  ],
+  "position_match": true
+ },
+ "P-384": {
+  "run": "P-384",
+  "published_seed": "A335926AA319A27A1D00896A6773A4827ACDAC73",
+  "published_index": 2688,
+  "anthropic_timestamp": 872952608,
+  "anthropic_timestamp_utc": "1997-08-30 14:50:08 UTC",
+  "seed_derives_published_b": true,
+  "recovery_seconds": 0.3,
+  "recovered": true,
+  "walkback_steps": 53741,
+  "walkback_initial_state": "0x34083320330e",
+  "low16_is_0x330E": true,
+  "t_recovered": 872952608,
+  "timestamp_match": true,
+  "seed_positions_in_prefix": [
+   2688
+  ],
+  "position_match": true
+ },
+ "P-521": {
+  "run": "P-521",
+  "published_seed": "D09E8800291CB85396CC6717393284AAA0DA64BA",
+  "published_index": 1136,
+  "anthropic_timestamp": 871002724,
+  "anthropic_timestamp_utc": "1997-08-08 01:12:04 UTC",
+  "seed_derives_published_b": true,
+  "recovery_seconds": 0.31,
+  "recovered": true,
+  "walkback_steps": 22701,
+  "walkback_initial_state": "0x33ea7264330e",
+  "low16_is_0x330E": true,
+  "t_recovered": 871002724,
+  "timestamp_match": true,
+  "seed_positions_in_prefix": [
+   1136
+  ],
+  "position_match": true
+ },
+ "prime192v2": {
+  "run": "prime192v2",
+  "published_seed": "31A92EE2029FD10D901B113E990710F0D21AC6B6",
+  "published_index": 6013,
+  "anthropic_timestamp": 863966734,
+  "anthropic_timestamp_utc": "1997-05-18 14:45:34 UTC",
+  "seed_derives_published_b": true,
+  "recovery_seconds": 0.22,
+  "recovered": true,
+  "walkback_steps": 120241,
+  "walkback_initial_state": "0x337f160e330e",
+  "low16_is_0x330E": true,
+  "t_recovered": 863966734,
+  "timestamp_match": true,
+  "seed_positions_in_prefix": [
+   6013
+  ],
+  "position_match": true
+ },
+ "prime192v3": {
+  "run": "prime192v3",
+  "published_seed": "C469684435DEB378C4B65CA9591E2A5763059A2E",
+  "published_index": 5228,
+  "anthropic_timestamp": 863966734,
+  "anthropic_timestamp_utc": "1997-05-18 14:45:34 UTC",
+  "seed_derives_published_b": true,
+  "recovery_seconds": 0.22,
+  "recovered": true,
+  "walkback_steps": 104541,
+  "walkback_initial_state": "0x337f160e330e",
+  "low16_is_0x330E": true,
+  "t_recovered": 863966734,
+  "timestamp_match": true,
+  "seed_positions_in_prefix": [
+   5228
+  ],
+  "position_match": true
+ },
+ "prime239v1": {
+  "run": "prime239v1",
+  "published_seed": "E43BB460F0B80CC0C0B075798E948060F8321B7D",
+  "published_index": 2185,
+  "anthropic_timestamp": 863711343,
+  "anthropic_timestamp_utc": "1997-05-15 15:49:03 UTC",
+  "seed_derives_published_b": true,
+  "recovery_seconds": 0.31,
+  "recovered": true,
+  "walkback_steps": 43681,
+  "walkback_initial_state": "0x337b306f330e",
+  "low16_is_0x330E": true,
+  "t_recovered": 863711343,
+  "timestamp_match": true,
+  "seed_positions_in_prefix": [
+   2185
+  ],
+  "position_match": true
+ },
+ "prime239v2": {
+  "run": "prime239v2",
+  "published_seed": "E8B4011604095303CA3B8099982BE09FCB9AE616",
+  "published_index": 2320,
+  "anthropic_timestamp": 863711343,
+  "anthropic_timestamp_utc": "1997-05-15 15:49:03 UTC",
+  "seed_derives_published_b": true,
+  "recovery_seconds": 0.39,
+  "recovered": true,
+  "walkback_steps": 46381,
+  "walkback_initial_state": "0x337b306f330e",
+  "low16_is_0x330E": true,
+  "t_recovered": 863711343,
+  "timestamp_match": true,
+  "seed_positions_in_prefix": [
+   2320
+  ],
+  "position_match": true
+ },
+ "prime239v3": {
+  "run": "prime239v3",
+  "published_seed": "7D7374168FFE3471B60A857686A19475D3BFA2FF",
+  "published_index": 3048,
+  "anthropic_timestamp": 863711343,
+  "anthropic_timestamp_utc": "1997-05-15 15:49:03 UTC",
+  "seed_derives_published_b": true,
+  "recovery_seconds": 0.29,
+  "recovered": true,
+  "walkback_steps": 60941,
+  "walkback_initial_state": "0x337b306f330e",
+  "low16_is_0x330E": true,
+  "t_recovered": 863711343,
+  "timestamp_match": true,
+  "seed_positions_in_prefix": [
+   3048
+  ],
+  "position_match": true
+ }
+}

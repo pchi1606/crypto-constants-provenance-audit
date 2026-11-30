@@ -1,0 +1,97 @@
+{
+ "sublimb": "a",
+ "campaign": "frozen permutation guard",
+ "parameters": {
+  "replicates": 100000,
+  "seed": 20261104,
+  "source": "reproduction package: code/round5_analyses.py (rng default_rng(20261104), REPS=100_000); manuscript Method P3 printed parameterization"
+ },
+ "pick_matrix_source": "review-artifact/data/battery_results.json rules (viable_ns counts + per-rule matches)",
+ "p3_permutation_null": {
+  "replicates": 100000,
+  "pinned_seed": 20261104,
+  "per_run_match_prob": {
+   "P-256": 0.1111111111111111,
+   "P-224": 0.017241379310344827,
+   "prime239v1": 0.07692307692307693,
+   "prime239v2": 0.07142857142857142,
+   "prime239v3": 0.047619047619047616,
+   "prime192v2": 0.02564102564102564,
+   "prime192v3": 0.034482758620689655,
+   "P-192": 0.25,
+   "P-521": 0.5,
+   "P-384": 0.1
+  },
+  "observed_matches": {
+   "R1_forward_first_viable": 0,
+   "R2_reverse_last_viable": 10,
+   "R4_stride2_phase0": 0,
+   "R4_stride2_phase1": 0,
+   "R4_stride3_phase0": 1,
+   "R4_stride3_phase1": 0,
+   "R4_stride3_phase2": 0,
+   "D_lex_min_seed": 1,
+   "D_lex_max_seed": 1,
+   "D_min_hamming": 2,
+   "D_max_hamming": 0,
+   "D_median_viable": 0
+  },
+  "P_minHamming_ge_2_MC": 0.35254,
+  "P_minHamming_ge_2_exact": 0.3526085696892298,
+  "P_stride3p0_ge_1_MC": 0.77223,
+  "P_stride3p0_ge_1_exact": 0.7735819471848009,
+  "P_any_rule_matches_all_10_exact_bound": 6.647639632965841e-11,
+  "MC_max_matches_seen": 7
+ },
+ "deposited_round5_values": {
+  "replicates": 100000,
+  "pinned_seed": 20261104,
+  "per_run_match_prob": {
+   "P-256": 0.1111111111111111,
+   "P-224": 0.017241379310344827,
+   "prime239v1": 0.07692307692307693,
+   "prime239v2": 0.07142857142857142,
+   "prime239v3": 0.047619047619047616,
+   "prime192v2": 0.02564102564102564,
+   "prime192v3": 0.034482758620689655,
+   "P-192": 0.25,
+   "P-521": 0.5,
+   "P-384": 0.1
+  },
+  "observed_matches": {
+   "R1_forward_first_viable": 0,
+   "R2_reverse_last_viable": 10,
+   "R4_stride2_phase0": 0,
+   "R4_stride2_phase1": 0,
+   "R4_stride3_phase0": 1,
+   "R4_stride3_phase1": 0,
+   "R4_stride3_phase2": 0,
+   "D_lex_min_seed": 1,
+   "D_lex_max_seed": 1,
+   "D_min_hamming": 2,
+   "D_max_hamming": 0,
+   "D_median_viable": 0
+  },
+  "P_minHamming_ge_2_MC": 0.35254,
+  "P_minHamming_ge_2_exact": 0.3526085696892298,
+  "P_stride3p0_ge_1_MC": 0.77223,
+  "P_stride3p0_ge_1_exact": 0.7735819471848009,
+  "P_any_rule_matches_all_10_exact_bound": 6.647639632965841e-11,
+  "MC_max_matches_seen": 7
+ },
+ "value_by_value_agreement_with_deposit": {
+  "replicates": true,
+  "pinned_seed": true,
+  "per_run_match_prob": true,
+  "observed_matches": true,
+  "P_minHamming_ge_2_MC": true,
+  "P_minHamming_ge_2_exact": true,
+  "P_stride3p0_ge_1_MC": true,
+  "P_stride3p0_ge_1_exact": true,
+  "P_any_rule_matches_all_10_exact_bound": true,
+  "MC_max_matches_seen": true
+ },
+ "all_agree": true,
+ "wall_s": 0.458,
+ "cpu_s": 0.054
+}

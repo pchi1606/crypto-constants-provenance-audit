@@ -1,0 +1,1940 @@
+{
+ "sublimb": "g",
+ "campaign": "15 crash-and-restart/staging configurations (protocol 4e) re-indexed from stored enumeration outcomes",
+ "stored_rows_total": 29924,
+ "stored_rows_per_run": {
+  "P-256": 1842,
+  "P-192": 139,
+  "P-384": 1605,
+  "P-224": 7026,
+  "prime239v1": 2185,
+  "P-521": 518,
+  "prime192v2": 6013,
+  "prime192v3": 5228,
+  "prime239v2": 2320,
+  "prime239v3": 3048
+ },
+ "configs_executed": 15,
+ "results": [
+  {
+   "config": {
+    "kind": "restart",
+    "r": 1,
+    "dt_s": 0,
+    "name": "restart_r1_dt0s"
+   },
+   "per_run": {
+    "prime239v1": {
+     "pick": 6,
+     "segment": 0,
+     "concatenated_index": 6,
+     "segment_seed_offsets": [
+      863711343,
+      863711343
+     ],
+     "published": 2185,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime239v2": {
+     "pick": 6,
+     "segment": 0,
+     "concatenated_index": 6,
+     "segment_seed_offsets": [
+      863711343,
+      863711343
+     ],
+     "published": 2320,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime239v3": {
+     "pick": 6,
+     "segment": 0,
+     "concatenated_index": 6,
+     "segment_seed_offsets": [
+      863711343,
+      863711343
+     ],
+     "published": 3048,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime192v2": {
+     "pick": 14,
+     "segment": 0,
+     "concatenated_index": 14,
+     "segment_seed_offsets": [
+      863966734,
+      863966734
+     ],
+     "published": 6013,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime192v3": {
+     "pick": 14,
+     "segment": 0,
+     "concatenated_index": 14,
+     "segment_seed_offsets": [
+      863966734,
+      863966734
+     ],
+     "published": 5228,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-192": {
+     "pick": 14,
+     "segment": 0,
+     "concatenated_index": 14,
+     "segment_seed_offsets": [
+      863966734,
+      863966734
+     ],
+     "published": 139,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-521": {
+     "pick": 242,
+     "segment": 0,
+     "concatenated_index": 242,
+     "segment_seed_offsets": [
+      871002724,
+      871002724
+     ],
+     "published": 1136,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-256": {
+     "pick": 78,
+     "segment": 0,
+     "concatenated_index": 78,
+     "segment_seed_offsets": [
+      871696354,
+      871696354
+     ],
+     "published": 1842,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-384": {
+     "pick": 325,
+     "segment": 0,
+     "concatenated_index": 325,
+     "segment_seed_offsets": [
+      872952608,
+      872952608
+     ],
+     "published": 2688,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-224": {
+     "pick": 77,
+     "segment": 0,
+     "concatenated_index": 77,
+     "segment_seed_offsets": [
+      891607927,
+      891607927
+     ],
+     "published": 7026,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    }
+   },
+   "runs_reproduced": 0,
+   "explains_all_ten": false
+  },
+  {
+   "config": {
+    "kind": "restart",
+    "r": 1,
+    "dt_s": 1,
+    "name": "restart_r1_dt1s"
+   },
+   "per_run": {
+    "prime239v1": {
+     "pick": 6,
+     "segment": 0,
+     "concatenated_index": 6,
+     "segment_seed_offsets": [
+      863711343,
+      863711344
+     ],
+     "published": 2185,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime239v2": {
+     "pick": 6,
+     "segment": 0,
+     "concatenated_index": 6,
+     "segment_seed_offsets": [
+      863711343,
+      863711344
+     ],
+     "published": 2320,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime239v3": {
+     "pick": 6,
+     "segment": 0,
+     "concatenated_index": 6,
+     "segment_seed_offsets": [
+      863711343,
+      863711344
+     ],
+     "published": 3048,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime192v2": {
+     "pick": 14,
+     "segment": 0,
+     "concatenated_index": 14,
+     "segment_seed_offsets": [
+      863966734,
+      863966735
+     ],
+     "published": 6013,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime192v3": {
+     "pick": 14,
+     "segment": 0,
+     "concatenated_index": 14,
+     "segment_seed_offsets": [
+      863966734,
+      863966735
+     ],
+     "published": 5228,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-192": {
+     "pick": 14,
+     "segment": 0,
+     "concatenated_index": 14,
+     "segment_seed_offsets": [
+      863966734,
+      863966735
+     ],
+     "published": 139,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-521": {
+     "pick": 242,
+     "segment": 0,
+     "concatenated_index": 242,
+     "segment_seed_offsets": [
+      871002724,
+      871002725
+     ],
+     "published": 1136,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-256": {
+     "pick": 78,
+     "segment": 0,
+     "concatenated_index": 78,
+     "segment_seed_offsets": [
+      871696354,
+      871696355
+     ],
+     "published": 1842,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-384": {
+     "pick": 325,
+     "segment": 0,
+     "concatenated_index": 325,
+     "segment_seed_offsets": [
+      872952608,
+      872952609
+     ],
+     "published": 2688,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-224": {
+     "pick": 77,
+     "segment": 0,
+     "concatenated_index": 77,
+     "segment_seed_offsets": [
+      891607927,
+      891607928
+     ],
+     "published": 7026,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    }
+   },
+   "runs_reproduced": 0,
+   "explains_all_ten": false
+  },
+  {
+   "config": {
+    "kind": "restart",
+    "r": 1,
+    "dt_s": 60,
+    "name": "restart_r1_dt60s"
+   },
+   "per_run": {
+    "prime239v1": {
+     "pick": 6,
+     "segment": 0,
+     "concatenated_index": 6,
+     "segment_seed_offsets": [
+      863711343,
+      863711403
+     ],
+     "published": 2185,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime239v2": {
+     "pick": 6,
+     "segment": 0,
+     "concatenated_index": 6,
+     "segment_seed_offsets": [
+      863711343,
+      863711403
+     ],
+     "published": 2320,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime239v3": {
+     "pick": 6,
+     "segment": 0,
+     "concatenated_index": 6,
+     "segment_seed_offsets": [
+      863711343,
+      863711403
+     ],
+     "published": 3048,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime192v2": {
+     "pick": 14,
+     "segment": 0,
+     "concatenated_index": 14,
+     "segment_seed_offsets": [
+      863966734,
+      863966794
+     ],
+     "published": 6013,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime192v3": {
+     "pick": 14,
+     "segment": 0,
+     "concatenated_index": 14,
+     "segment_seed_offsets": [
+      863966734,
+      863966794
+     ],
+     "published": 5228,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-192": {
+     "pick": 14,
+     "segment": 0,
+     "concatenated_index": 14,
+     "segment_seed_offsets": [
+      863966734,
+      863966794
+     ],
+     "published": 139,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-521": {
+     "pick": 242,
+     "segment": 0,
+     "concatenated_index": 242,
+     "segment_seed_offsets": [
+      871002724,
+      871002784
+     ],
+     "published": 1136,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-256": {
+     "pick": 78,
+     "segment": 0,
+     "concatenated_index": 78,
+     "segment_seed_offsets": [
+      871696354,
+      871696414
+     ],
+     "published": 1842,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-384": {
+     "pick": 325,
+     "segment": 0,
+     "concatenated_index": 325,
+     "segment_seed_offsets": [
+      872952608,
+      872952668
+     ],
+     "published": 2688,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-224": {
+     "pick": 77,
+     "segment": 0,
+     "concatenated_index": 77,
+     "segment_seed_offsets": [
+      891607927,
+      891607987
+     ],
+     "published": 7026,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    }
+   },
+   "runs_reproduced": 0,
+   "explains_all_ten": false
+  },
+  {
+   "config": {
+    "kind": "restart",
+    "r": 1,
+    "dt_s": 3600,
+    "name": "restart_r1_dt3600s"
+   },
+   "per_run": {
+    "prime239v1": {
+     "pick": 6,
+     "segment": 0,
+     "concatenated_index": 6,
+     "segment_seed_offsets": [
+      863711343,
+      863714943
+     ],
+     "published": 2185,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime239v2": {
+     "pick": 6,
+     "segment": 0,
+     "concatenated_index": 6,
+     "segment_seed_offsets": [
+      863711343,
+      863714943
+     ],
+     "published": 2320,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime239v3": {
+     "pick": 6,
+     "segment": 0,
+     "concatenated_index": 6,
+     "segment_seed_offsets": [
+      863711343,
+      863714943
+     ],
+     "published": 3048,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime192v2": {
+     "pick": 14,
+     "segment": 0,
+     "concatenated_index": 14,
+     "segment_seed_offsets": [
+      863966734,
+      863970334
+     ],
+     "published": 6013,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime192v3": {
+     "pick": 14,
+     "segment": 0,
+     "concatenated_index": 14,
+     "segment_seed_offsets": [
+      863966734,
+      863970334
+     ],
+     "published": 5228,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-192": {
+     "pick": 14,
+     "segment": 0,
+     "concatenated_index": 14,
+     "segment_seed_offsets": [
+      863966734,
+      863970334
+     ],
+     "published": 139,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-521": {
+     "pick": 242,
+     "segment": 0,
+     "concatenated_index": 242,
+     "segment_seed_offsets": [
+      871002724,
+      871006324
+     ],
+     "published": 1136,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-256": {
+     "pick": 78,
+     "segment": 0,
+     "concatenated_index": 78,
+     "segment_seed_offsets": [
+      871696354,
+      871699954
+     ],
+     "published": 1842,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-384": {
+     "pick": 325,
+     "segment": 0,
+     "concatenated_index": 325,
+     "segment_seed_offsets": [
+      872952608,
+      872956208
+     ],
+     "published": 2688,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-224": {
+     "pick": 77,
+     "segment": 0,
+     "concatenated_index": 77,
+     "segment_seed_offsets": [
+      891607927,
+      891611527
+     ],
+     "published": 7026,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    }
+   },
+   "runs_reproduced": 0,
+   "explains_all_ten": false
+  },
+  {
+   "config": {
+    "kind": "restart",
+    "r": 2,
+    "dt_s": 0,
+    "name": "restart_r2_dt0s"
+   },
+   "per_run": {
+    "prime239v1": {
+     "pick": 6,
+     "segment": 0,
+     "concatenated_index": 6,
+     "segment_seed_offsets": [
+      863711343,
+      863711343,
+      863711343
+     ],
+     "published": 2185,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime239v2": {
+     "pick": 6,
+     "segment": 0,
+     "concatenated_index": 6,
+     "segment_seed_offsets": [
+      863711343,
+      863711343,
+      863711343
+     ],
+     "published": 2320,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime239v3": {
+     "pick": 6,
+     "segment": 0,
+     "concatenated_index": 6,
+     "segment_seed_offsets": [
+      863711343,
+      863711343,
+      863711343
+     ],
+     "published": 3048,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime192v2": {
+     "pick": 14,
+     "segment": 0,
+     "concatenated_index": 14,
+     "segment_seed_offsets": [
+      863966734,
+      863966734,
+      863966734
+     ],
+     "published": 6013,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime192v3": {
+     "pick": 14,
+     "segment": 0,
+     "concatenated_index": 14,
+     "segment_seed_offsets": [
+      863966734,
+      863966734,
+      863966734
+     ],
+     "published": 5228,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-192": {
+     "pick": 14,
+     "segment": 0,
+     "concatenated_index": 14,
+     "segment_seed_offsets": [
+      863966734,
+      863966734,
+      863966734
+     ],
+     "published": 139,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-521": {
+     "pick": 242,
+     "segment": 0,
+     "concatenated_index": 242,
+     "segment_seed_offsets": [
+      871002724,
+      871002724,
+      871002724
+     ],
+     "published": 1136,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-256": {
+     "pick": 78,
+     "segment": 0,
+     "concatenated_index": 78,
+     "segment_seed_offsets": [
+      871696354,
+      871696354,
+      871696354
+     ],
+     "published": 1842,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-384": {
+     "pick": 325,
+     "segment": 0,
+     "concatenated_index": 325,
+     "segment_seed_offsets": [
+      872952608,
+      872952608,
+      872952608
+     ],
+     "published": 2688,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-224": {
+     "pick": 77,
+     "segment": 0,
+     "concatenated_index": 77,
+     "segment_seed_offsets": [
+      891607927,
+      891607927,
+      891607927
+     ],
+     "published": 7026,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    }
+   },
+   "runs_reproduced": 0,
+   "explains_all_ten": false
+  },
+  {
+   "config": {
+    "kind": "restart",
+    "r": 2,
+    "dt_s": 1,
+    "name": "restart_r2_dt1s"
+   },
+   "per_run": {
+    "prime239v1": {
+     "pick": 6,
+     "segment": 0,
+     "concatenated_index": 6,
+     "segment_seed_offsets": [
+      863711343,
+      863711344,
+      863711345
+     ],
+     "published": 2185,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime239v2": {
+     "pick": 6,
+     "segment": 0,
+     "concatenated_index": 6,
+     "segment_seed_offsets": [
+      863711343,
+      863711344,
+      863711345
+     ],
+     "published": 2320,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime239v3": {
+     "pick": 6,
+     "segment": 0,
+     "concatenated_index": 6,
+     "segment_seed_offsets": [
+      863711343,
+      863711344,
+      863711345
+     ],
+     "published": 3048,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime192v2": {
+     "pick": 14,
+     "segment": 0,
+     "concatenated_index": 14,
+     "segment_seed_offsets": [
+      863966734,
+      863966735,
+      863966736
+     ],
+     "published": 6013,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime192v3": {
+     "pick": 14,
+     "segment": 0,
+     "concatenated_index": 14,
+     "segment_seed_offsets": [
+      863966734,
+      863966735,
+      863966736
+     ],
+     "published": 5228,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-192": {
+     "pick": 14,
+     "segment": 0,
+     "concatenated_index": 14,
+     "segment_seed_offsets": [
+      863966734,
+      863966735,
+      863966736
+     ],
+     "published": 139,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-521": {
+     "pick": 242,
+     "segment": 0,
+     "concatenated_index": 242,
+     "segment_seed_offsets": [
+      871002724,
+      871002725,
+      871002726
+     ],
+     "published": 1136,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-256": {
+     "pick": 78,
+     "segment": 0,
+     "concatenated_index": 78,
+     "segment_seed_offsets": [
+      871696354,
+      871696355,
+      871696356
+     ],
+     "published": 1842,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-384": {
+     "pick": 325,
+     "segment": 0,
+     "concatenated_index": 325,
+     "segment_seed_offsets": [
+      872952608,
+      872952609,
+      872952610
+     ],
+     "published": 2688,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-224": {
+     "pick": 77,
+     "segment": 0,
+     "concatenated_index": 77,
+     "segment_seed_offsets": [
+      891607927,
+      891607928,
+      891607929
+     ],
+     "published": 7026,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    }
+   },
+   "runs_reproduced": 0,
+   "explains_all_ten": false
+  },
+  {
+   "config": {
+    "kind": "restart",
+    "r": 2,
+    "dt_s": 60,
+    "name": "restart_r2_dt60s"
+   },
+   "per_run": {
+    "prime239v1": {
+     "pick": 6,
+     "segment": 0,
+     "concatenated_index": 6,
+     "segment_seed_offsets": [
+      863711343,
+      863711403,
+      863711463
+     ],
+     "published": 2185,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime239v2": {
+     "pick": 6,
+     "segment": 0,
+     "concatenated_index": 6,
+     "segment_seed_offsets": [
+      863711343,
+      863711403,
+      863711463
+     ],
+     "published": 2320,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime239v3": {
+     "pick": 6,
+     "segment": 0,
+     "concatenated_index": 6,
+     "segment_seed_offsets": [
+      863711343,
+      863711403,
+      863711463
+     ],
+     "published": 3048,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime192v2": {
+     "pick": 14,
+     "segment": 0,
+     "concatenated_index": 14,
+     "segment_seed_offsets": [
+      863966734,
+      863966794,
+      863966854
+     ],
+     "published": 6013,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime192v3": {
+     "pick": 14,
+     "segment": 0,
+     "concatenated_index": 14,
+     "segment_seed_offsets": [
+      863966734,
+      863966794,
+      863966854
+     ],
+     "published": 5228,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-192": {
+     "pick": 14,
+     "segment": 0,
+     "concatenated_index": 14,
+     "segment_seed_offsets": [
+      863966734,
+      863966794,
+      863966854
+     ],
+     "published": 139,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-521": {
+     "pick": 242,
+     "segment": 0,
+     "concatenated_index": 242,
+     "segment_seed_offsets": [
+      871002724,
+      871002784,
+      871002844
+     ],
+     "published": 1136,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-256": {
+     "pick": 78,
+     "segment": 0,
+     "concatenated_index": 78,
+     "segment_seed_offsets": [
+      871696354,
+      871696414,
+      871696474
+     ],
+     "published": 1842,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-384": {
+     "pick": 325,
+     "segment": 0,
+     "concatenated_index": 325,
+     "segment_seed_offsets": [
+      872952608,
+      872952668,
+      872952728
+     ],
+     "published": 2688,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-224": {
+     "pick": 77,
+     "segment": 0,
+     "concatenated_index": 77,
+     "segment_seed_offsets": [
+      891607927,
+      891607987,
+      891608047
+     ],
+     "published": 7026,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    }
+   },
+   "runs_reproduced": 0,
+   "explains_all_ten": false
+  },
+  {
+   "config": {
+    "kind": "restart",
+    "r": 2,
+    "dt_s": 3600,
+    "name": "restart_r2_dt3600s"
+   },
+   "per_run": {
+    "prime239v1": {
+     "pick": 6,
+     "segment": 0,
+     "concatenated_index": 6,
+     "segment_seed_offsets": [
+      863711343,
+      863714943,
+      863718543
+     ],
+     "published": 2185,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime239v2": {
+     "pick": 6,
+     "segment": 0,
+     "concatenated_index": 6,
+     "segment_seed_offsets": [
+      863711343,
+      863714943,
+      863718543
+     ],
+     "published": 2320,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime239v3": {
+     "pick": 6,
+     "segment": 0,
+     "concatenated_index": 6,
+     "segment_seed_offsets": [
+      863711343,
+      863714943,
+      863718543
+     ],
+     "published": 3048,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime192v2": {
+     "pick": 14,
+     "segment": 0,
+     "concatenated_index": 14,
+     "segment_seed_offsets": [
+      863966734,
+      863970334,
+      863973934
+     ],
+     "published": 6013,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime192v3": {
+     "pick": 14,
+     "segment": 0,
+     "concatenated_index": 14,
+     "segment_seed_offsets": [
+      863966734,
+      863970334,
+      863973934
+     ],
+     "published": 5228,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-192": {
+     "pick": 14,
+     "segment": 0,
+     "concatenated_index": 14,
+     "segment_seed_offsets": [
+      863966734,
+      863970334,
+      863973934
+     ],
+     "published": 139,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-521": {
+     "pick": 242,
+     "segment": 0,
+     "concatenated_index": 242,
+     "segment_seed_offsets": [
+      871002724,
+      871006324,
+      871009924
+     ],
+     "published": 1136,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-256": {
+     "pick": 78,
+     "segment": 0,
+     "concatenated_index": 78,
+     "segment_seed_offsets": [
+      871696354,
+      871699954,
+      871703554
+     ],
+     "published": 1842,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-384": {
+     "pick": 325,
+     "segment": 0,
+     "concatenated_index": 325,
+     "segment_seed_offsets": [
+      872952608,
+      872956208,
+      872959808
+     ],
+     "published": 2688,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-224": {
+     "pick": 77,
+     "segment": 0,
+     "concatenated_index": 77,
+     "segment_seed_offsets": [
+      891607927,
+      891611527,
+      891615127
+     ],
+     "published": 7026,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    }
+   },
+   "runs_reproduced": 0,
+   "explains_all_ten": false
+  },
+  {
+   "config": {
+    "kind": "restart",
+    "r": 3,
+    "dt_s": 0,
+    "name": "restart_r3_dt0s"
+   },
+   "per_run": {
+    "prime239v1": {
+     "pick": 6,
+     "segment": 0,
+     "concatenated_index": 6,
+     "segment_seed_offsets": [
+      863711343,
+      863711343,
+      863711343,
+      863711343
+     ],
+     "published": 2185,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime239v2": {
+     "pick": 6,
+     "segment": 0,
+     "concatenated_index": 6,
+     "segment_seed_offsets": [
+      863711343,
+      863711343,
+      863711343,
+      863711343
+     ],
+     "published": 2320,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime239v3": {
+     "pick": 6,
+     "segment": 0,
+     "concatenated_index": 6,
+     "segment_seed_offsets": [
+      863711343,
+      863711343,
+      863711343,
+      863711343
+     ],
+     "published": 3048,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime192v2": {
+     "pick": 14,
+     "segment": 0,
+     "concatenated_index": 14,
+     "segment_seed_offsets": [
+      863966734,
+      863966734,
+      863966734,
+      863966734
+     ],
+     "published": 6013,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime192v3": {
+     "pick": 14,
+     "segment": 0,
+     "concatenated_index": 14,
+     "segment_seed_offsets": [
+      863966734,
+      863966734,
+      863966734,
+      863966734
+     ],
+     "published": 5228,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-192": {
+     "pick": 14,
+     "segment": 0,
+     "concatenated_index": 14,
+     "segment_seed_offsets": [
+      863966734,
+      863966734,
+      863966734,
+      863966734
+     ],
+     "published": 139,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-521": {
+     "pick": 242,
+     "segment": 0,
+     "concatenated_index": 242,
+     "segment_seed_offsets": [
+      871002724,
+      871002724,
+      871002724,
+      871002724
+     ],
+     "published": 1136,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-256": {
+     "pick": 78,
+     "segment": 0,
+     "concatenated_index": 78,
+     "segment_seed_offsets": [
+      871696354,
+      871696354,
+      871696354,
+      871696354
+     ],
+     "published": 1842,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-384": {
+     "pick": 325,
+     "segment": 0,
+     "concatenated_index": 325,
+     "segment_seed_offsets": [
+      872952608,
+      872952608,
+      872952608,
+      872952608
+     ],
+     "published": 2688,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-224": {
+     "pick": 77,
+     "segment": 0,
+     "concatenated_index": 77,
+     "segment_seed_offsets": [
+      891607927,
+      891607927,
+      891607927,
+      891607927
+     ],
+     "published": 7026,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    }
+   },
+   "runs_reproduced": 0,
+   "explains_all_ten": false
+  },
+  {
+   "config": {
+    "kind": "restart",
+    "r": 3,
+    "dt_s": 1,
+    "name": "restart_r3_dt1s"
+   },
+   "per_run": {
+    "prime239v1": {
+     "pick": 6,
+     "segment": 0,
+     "concatenated_index": 6,
+     "segment_seed_offsets": [
+      863711343,
+      863711344,
+      863711345,
+      863711346
+     ],
+     "published": 2185,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime239v2": {
+     "pick": 6,
+     "segment": 0,
+     "concatenated_index": 6,
+     "segment_seed_offsets": [
+      863711343,
+      863711344,
+      863711345,
+      863711346
+     ],
+     "published": 2320,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime239v3": {
+     "pick": 6,
+     "segment": 0,
+     "concatenated_index": 6,
+     "segment_seed_offsets": [
+      863711343,
+      863711344,
+      863711345,
+      863711346
+     ],
+     "published": 3048,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime192v2": {
+     "pick": 14,
+     "segment": 0,
+     "concatenated_index": 14,
+     "segment_seed_offsets": [
+      863966734,
+      863966735,
+      863966736,
+      863966737
+     ],
+     "published": 6013,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime192v3": {
+     "pick": 14,
+     "segment": 0,
+     "concatenated_index": 14,
+     "segment_seed_offsets": [
+      863966734,
+      863966735,
+      863966736,
+      863966737
+     ],
+     "published": 5228,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-192": {
+     "pick": 14,
+     "segment": 0,
+     "concatenated_index": 14,
+     "segment_seed_offsets": [
+      863966734,
+      863966735,
+      863966736,
+      863966737
+     ],
+     "published": 139,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-521": {
+     "pick": 242,
+     "segment": 0,
+     "concatenated_index": 242,
+     "segment_seed_offsets": [
+      871002724,
+      871002725,
+      871002726,
+      871002727
+     ],
+     "published": 1136,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-256": {
+     "pick": 78,
+     "segment": 0,
+     "concatenated_index": 78,
+     "segment_seed_offsets": [
+      871696354,
+      871696355,
+      871696356,
+      871696357
+     ],
+     "published": 1842,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-384": {
+     "pick": 325,
+     "segment": 0,
+     "concatenated_index": 325,
+     "segment_seed_offsets": [
+      872952608,
+      872952609,
+      872952610,
+      872952611
+     ],
+     "published": 2688,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-224": {
+     "pick": 77,
+     "segment": 0,
+     "concatenated_index": 77,
+     "segment_seed_offsets": [
+      891607927,
+      891607928,
+      891607929,
+      891607930
+     ],
+     "published": 7026,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    }
+   },
+   "runs_reproduced": 0,
+   "explains_all_ten": false
+  },
+  {
+   "config": {
+    "kind": "restart",
+    "r": 3,
+    "dt_s": 60,
+    "name": "restart_r3_dt60s"
+   },
+   "per_run": {
+    "prime239v1": {
+     "pick": 6,
+     "segment": 0,
+     "concatenated_index": 6,
+     "segment_seed_offsets": [
+      863711343,
+      863711403,
+      863711463,
+      863711523
+     ],
+     "published": 2185,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime239v2": {
+     "pick": 6,
+     "segment": 0,
+     "concatenated_index": 6,
+     "segment_seed_offsets": [
+      863711343,
+      863711403,
+      863711463,
+      863711523
+     ],
+     "published": 2320,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime239v3": {
+     "pick": 6,
+     "segment": 0,
+     "concatenated_index": 6,
+     "segment_seed_offsets": [
+      863711343,
+      863711403,
+      863711463,
+      863711523
+     ],
+     "published": 3048,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime192v2": {
+     "pick": 14,
+     "segment": 0,
+     "concatenated_index": 14,
+     "segment_seed_offsets": [
+      863966734,
+      863966794,
+      863966854,
+      863966914
+     ],
+     "published": 6013,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime192v3": {
+     "pick": 14,
+     "segment": 0,
+     "concatenated_index": 14,
+     "segment_seed_offsets": [
+      863966734,
+      863966794,
+      863966854,
+      863966914
+     ],
+     "published": 5228,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-192": {
+     "pick": 14,
+     "segment": 0,
+     "concatenated_index": 14,
+     "segment_seed_offsets": [
+      863966734,
+      863966794,
+      863966854,
+      863966914
+     ],
+     "published": 139,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-521": {
+     "pick": 242,
+     "segment": 0,
+     "concatenated_index": 242,
+     "segment_seed_offsets": [
+      871002724,
+      871002784,
+      871002844,
+      871002904
+     ],
+     "published": 1136,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-256": {
+     "pick": 78,
+     "segment": 0,
+     "concatenated_index": 78,
+     "segment_seed_offsets": [
+      871696354,
+      871696414,
+      871696474,
+      871696534
+     ],
+     "published": 1842,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-384": {
+     "pick": 325,
+     "segment": 0,
+     "concatenated_index": 325,
+     "segment_seed_offsets": [
+      872952608,
+      872952668,
+      872952728,
+      872952788
+     ],
+     "published": 2688,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-224": {
+     "pick": 77,
+     "segment": 0,
+     "concatenated_index": 77,
+     "segment_seed_offsets": [
+      891607927,
+      891607987,
+      891608047,
+      891608107
+     ],
+     "published": 7026,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    }
+   },
+   "runs_reproduced": 0,
+   "explains_all_ten": false
+  },
+  {
+   "config": {
+    "kind": "restart",
+    "r": 3,
+    "dt_s": 3600,
+    "name": "restart_r3_dt3600s"
+   },
+   "per_run": {
+    "prime239v1": {
+     "pick": 6,
+     "segment": 0,
+     "concatenated_index": 6,
+     "segment_seed_offsets": [
+      863711343,
+      863714943,
+      863718543,
+      863722143
+     ],
+     "published": 2185,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime239v2": {
+     "pick": 6,
+     "segment": 0,
+     "concatenated_index": 6,
+     "segment_seed_offsets": [
+      863711343,
+      863714943,
+      863718543,
+      863722143
+     ],
+     "published": 2320,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime239v3": {
+     "pick": 6,
+     "segment": 0,
+     "concatenated_index": 6,
+     "segment_seed_offsets": [
+      863711343,
+      863714943,
+      863718543,
+      863722143
+     ],
+     "published": 3048,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime192v2": {
+     "pick": 14,
+     "segment": 0,
+     "concatenated_index": 14,
+     "segment_seed_offsets": [
+      863966734,
+      863970334,
+      863973934,
+      863977534
+     ],
+     "published": 6013,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime192v3": {
+     "pick": 14,
+     "segment": 0,
+     "concatenated_index": 14,
+     "segment_seed_offsets": [
+      863966734,
+      863970334,
+      863973934,
+      863977534
+     ],
+     "published": 5228,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-192": {
+     "pick": 14,
+     "segment": 0,
+     "concatenated_index": 14,
+     "segment_seed_offsets": [
+      863966734,
+      863970334,
+      863973934,
+      863977534
+     ],
+     "published": 139,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-521": {
+     "pick": 242,
+     "segment": 0,
+     "concatenated_index": 242,
+     "segment_seed_offsets": [
+      871002724,
+      871006324,
+      871009924,
+      871013524
+     ],
+     "published": 1136,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-256": {
+     "pick": 78,
+     "segment": 0,
+     "concatenated_index": 78,
+     "segment_seed_offsets": [
+      871696354,
+      871699954,
+      871703554,
+      871707154
+     ],
+     "published": 1842,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-384": {
+     "pick": 325,
+     "segment": 0,
+     "concatenated_index": 325,
+     "segment_seed_offsets": [
+      872952608,
+      872956208,
+      872959808,
+      872963408
+     ],
+     "published": 2688,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-224": {
+     "pick": 77,
+     "segment": 0,
+     "concatenated_index": 77,
+     "segment_seed_offsets": [
+      891607927,
+      891611527,
+      891615127,
+      891618727
+     ],
+     "published": 7026,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    }
+   },
+   "runs_reproduced": 0,
+   "explains_all_ten": false
+  },
+  {
+   "config": {
+    "kind": "staging",
+    "order": "full",
+    "name": "staging_full"
+   },
+   "per_run": {
+    "prime239v1": {
+     "pick": 6,
+     "published": 2185,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime239v2": {
+     "pick": 6,
+     "published": 2320,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime239v3": {
+     "pick": 6,
+     "published": 3048,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime192v2": {
+     "pick": 14,
+     "published": 6013,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime192v3": {
+     "pick": 14,
+     "published": 5228,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-192": {
+     "pick": 14,
+     "published": 139,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-521": {
+     "pick": 242,
+     "published": 1136,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-256": {
+     "pick": 78,
+     "published": 1842,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-384": {
+     "pick": 325,
+     "published": 2688,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-224": {
+     "pick": 77,
+     "published": 7026,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    }
+   },
+   "runs_reproduced": 0,
+   "explains_all_ten": false
+  },
+  {
+   "config": {
+    "kind": "staging",
+    "order": "p-first",
+    "name": "staging_p-first"
+   },
+   "per_run": {
+    "prime239v1": {
+     "pick": 6,
+     "published": 2185,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime239v2": {
+     "pick": 6,
+     "published": 2320,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime239v3": {
+     "pick": 6,
+     "published": 3048,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime192v2": {
+     "pick": 14,
+     "published": 6013,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime192v3": {
+     "pick": 14,
+     "published": 5228,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-192": {
+     "pick": 14,
+     "published": 139,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-521": {
+     "pick": 242,
+     "published": 1136,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-256": {
+     "pick": 78,
+     "published": 1842,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-384": {
+     "pick": 325,
+     "published": 2688,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-224": {
+     "pick": 77,
+     "published": 7026,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    }
+   },
+   "runs_reproduced": 0,
+   "explains_all_ten": false
+  },
+  {
+   "config": {
+    "kind": "staging",
+    "order": "order-only",
+    "name": "staging_order-only"
+   },
+   "per_run": {
+    "prime239v1": {
+     "pick": 6,
+     "published": 2185,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime239v2": {
+     "pick": 6,
+     "published": 2320,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime239v3": {
+     "pick": 6,
+     "published": 3048,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime192v2": {
+     "pick": 14,
+     "published": 6013,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "prime192v3": {
+     "pick": 14,
+     "published": 5228,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-192": {
+     "pick": 14,
+     "published": 139,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-521": {
+     "pick": 242,
+     "published": 1136,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-256": {
+     "pick": 78,
+     "published": 1842,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-384": {
+     "pick": 325,
+     "published": 2688,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    },
+    "P-224": {
+     "pick": 77,
+     "published": 7026,
+     "reproduces_published": false,
+     "scan_gap_at": null
+    }
+   },
+   "runs_reproduced": 0,
+   "explains_all_ten": false
+  }
+ ],
+ "any_config_explains_all_ten": false,
+ "wall_s": 0.004,
+ "cpu_s": 0.003
+}

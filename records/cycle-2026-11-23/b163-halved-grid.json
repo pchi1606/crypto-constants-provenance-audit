@@ -1,0 +1,24 @@
+{
+ "sublimb": "f",
+ "campaign": "halved-clock B-163 grid over the 1997-98 priority windows",
+ "parameterization": "stream seeded srand48(t/2) (integer halving \u2014 the reading that recovered B-233/283/409/571), binary extraction (per,shift,width)=(5,17,8) per protocol S7; candidate positions 1..200 compared byte-for-byte against B-163's published seed",
+ "target_seed_B-163": "85E25BFE5C86226CDB12016F7553F9D0E693A268",
+ "target_source": "committed grid package in the track (macbook-queue/crypto/run_b163.sh TARGET)",
+ "windows_t": [
+  [
+   858527343,
+   878136608
+  ],
+  [
+   886423927,
+   898010658
+  ]
+ ],
+ "timestamps_searched": 31195998,
+ "distinct_halved_streams": 15598001,
+ "matches": [],
+ "match_count": 0,
+ "cpu_s": 43.298,
+ "implementation": "s0-work/b163_halved.c (C, -O2); extraction validated byte-identical against the archived Python reproduce_seeds.candidate() on the B-233 halved-clock recovery (t/2=446413329, n=155 -> 74D59FF07F6B413D0EA14B344B20A2DB049B50C3) and the P-256 published seed (n=1842 -> C49D360886E704936A6678E1139D26B7819F7E90)",
+ "rate_sample": "1,000-timestamp sample (t=858527343..858528342): 501 distinct halved streams, 0.001 CPU-s -> ~1.0 us per timestamp"
+}

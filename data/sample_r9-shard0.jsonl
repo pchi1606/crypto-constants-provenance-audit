@@ -1,0 +1,19 @@
+{"run": "P-192", "n": 54, "class": "checked", "ellcard": "6277101735386680763835789423142189464104705107987329861864", "viable_flip": false, "verified": false, "ellsea": null, "sea_agree": null, "disagree": true}
+{"run": "prime192v3", "n": 3622, "class": "no-curve"}
+{"run": "prime192v2", "n": 5839, "class": "no-curve"}
+{"run": "prime192v3", "n": 1425, "class": "no-curve"}
+{"run": "prime192v2", "n": 735, "class": "checked", "ellcard": "6277101735386680763835789423238663778234141964460225559169", "viable_flip": false, "verified": false, "ellsea": null, "sea_agree": null, "disagree": true}
+{"run": "prime192v3", "n": 1502, "class": "no-curve"}
+{"run": "prime192v3", "n": 2426, "class": "checked", "ellcard": "6277101735386680763835789423176769710681033492258046505796", "viable_flip": false, "verified": true, "ellsea": null, "sea_agree": null, "disagree": false}
+{"run": "prime192v2", "n": 399, "class": "no-curve"}
+{"run": "prime192v3", "n": 3505, "class": "no-curve"}
+{"run": "prime192v3", "n": 761, "class": "checked", "ellcard": "6277101735386680763835789423312642530855789520644897853960", "viable_flip": false, "verified": false, "ellsea": null, "sea_agree": null, "disagree": true}
+{"run": "prime192v2", "n": 1051, "class": "no-curve"}
+{"run": "prime192v2", "n": 3457, "class": "checked", "ellcard": "6277101735386680763835789423343470694138928912968041205781", "viable_flip": false, "verified": true, "ellsea": null, "sea_agree": null, "disagree": false}
+{"run": "prime192v3", "n": 2549, "class": "no-curve"}
+{"run": "P-192", "n": 128, "class": "no-curve"}
+{"run": "prime192v2", "n": 2841, "class": "no-curve"}
+{"run": "prime192v2", "n": 737, "class": "checked", "ellcard": "6277101735386680763835789423096269387913324671717404000320", "viable_flip": false, "verified": false, "ellsea": null, "sea_agree": null, "disagree": true}
+{"run": "prime192v3", "n": 2745, "class": "checked", "ellcard": "6277101735386680763835789423184085777268931925719487137907", "viable_flip": false, "verified": true, "ellsea": null, "sea_agree": null, "disagree": false}
+{"run": "prime192v3", "n": 381, "class": "checked", "ellcard": "6277101735386680763835789423209922291694413327613937502987", "viable_flip": false, "verified": true, "ellsea": null, "sea_agree": null, "disagree": false}
+{"run": "prime192v2", "n": 5137, "class": "checked", "ellcard": "6277101735386680763835789423302605379304763005628574909412", "viable_flip": false, "verified": false, "ellsea": null, "sea_agree": null, "disagree": true}

@@ -1,0 +1,136 @@
+{
+ "secp256k1": {
+  "verdict": "PARTIAL - screened, not counted as an audited case",
+  "p_form_identity": true,
+  "p_is_prime": true,
+  "G_on_curve": true,
+  "q_is_prime": true,
+  "q_times_G_is_infinity": true,
+  "screen_reason": "SEC 2 documents the parameters but no generation procedure or seed/input from which G was derived; the rigidity arithmetic (prime form, a=0, smallest b=7 form, prime order, G of full order) verifies, but there is no candidate stream and no documented selection step to audit end-to-end. G's provenance is undocumented - the same class of gap as P-256, with no reconstruction available."
+ },
+ "curve448": {
+  "verdict": "PARTIAL - screened, not counted as an audited case",
+  "p_is_prime": true,
+  "base_u5_on_curve": true,
+  "screen_reason": "RFC 7748/8032 document the rigidity criteria and the prime form, and the base point lies on the curve, but re-auditing the minimality selection (A=156326 as the first coefficient meeting the curve+twist criteria) requires a curve-order computation for each candidate A - the Schoof-class computation this environment lacks (no PARI/GP). Criteria documented; selection not re-enumerated."
+ },
+ "dual_ec": {
+  "verdict": "SCREENED OUT",
+  "screen_reason": "SP 800-90 publishes P and Q with no generation procedure, no seed, and no verifiable-randomness claim for Q. There is no documented provenance claim of the auditable form (inputs -> procedure -> constants); the known structural concern (a secret d with Q = dP, Shumow-Ferguson) is undecidable from the public record by construction. Nothing to reconstruct; recorded as the limiting case the audit method cannot reach."
+ },
+ "blowfish": {
+  "verdict": "SCREENED OUT (environment)",
+  "screen_reason": "The claim (P-array/S-boxes = hexadecimal digits of pi) is auditable in principle and the pi digit stream itself was independently verified in this session via the Brainpool seed derivation (floor(pi*2^1120) reproduces all 7 Brainpool prime seeds). The full published Blowfish tables were not available from a primary source in this environment (no local crypto library copy), so no word-by-word comparison was run; not counted as an audited case."
+ },
+ "mundane": {
+  "ordinals": {
+   "P-256": {
+    "published": 1842,
+    "ordinal_in_viable_list": 9,
+    "viable_count": 9
+   },
+   "P-224": {
+    "published": 7026,
+    "ordinal_in_viable_list": 58,
+    "viable_count": 58
+   },
+   "prime239v1": {
+    "published": 2185,
+    "ordinal_in_viable_list": 13,
+    "viable_count": 13
+   },
+   "prime239v2": {
+    "published": 2320,
+    "ordinal_in_viable_list": 14,
+    "viable_count": 14
+   },
+   "prime239v3": {
+    "published": 3048,
+    "ordinal_in_viable_list": 21,
+    "viable_count": 21
+   },
+   "prime192v2": {
+    "published": 6013,
+    "ordinal_in_viable_list": 39,
+    "viable_count": 39
+   },
+   "prime192v3": {
+    "published": 5228,
+    "ordinal_in_viable_list": 29,
+    "viable_count": 29
+   },
+   "P-192": {
+    "published": 139,
+    "ordinal_in_viable_list": 4,
+    "viable_count": 4
+   },
+   "P-521": {
+    "published": 1136,
+    "ordinal_in_viable_list": 2,
+    "viable_count": 2
+   },
+   "P-384": {
+    "published": 2688,
+    "ordinal_in_viable_list": 10,
+    "viable_count": 10
+   }
+  },
+  "ordinal_universal_rule": {
+   "ordinals_all_equal": false,
+   "note": "A universal k-th-viable (equivalently fixed-ordinal restart) rule requires one ordinal across runs; per-run free restart offsets can always place the restart in (prev viable, published] and are vacuous - bound, not a test."
+  },
+  "batch_grid_explains_all10": [
+   "B8:first_viable_in_its_batch",
+   "B8:last_viable_in_its_batch",
+   "B16:last_viable_in_its_batch",
+   "B32:last_viable_in_its_batch",
+   "B64:last_viable_in_its_batch",
+   "B128:last_viable_in_its_batch",
+   "B256:last_viable_in_its_batch",
+   "B512:last_viable_in_its_batch",
+   "B1024:last_viable_in_its_batch",
+   "B2048:last_viable_in_its_batch"
+  ],
+  "batch_grid_total_tested": 36,
+  "batch_grid_any_partial_best": 10,
+  "race_model": "NOT RUN - per-candidate evaluation costs were never recorded in the enumeration (same gap as the original battery's not_evaluated entry); a wall-clock race cannot be simulated without measured costs. Bound restated.",
+  "primality_panel_139": {
+   "count": 139,
+   "all_actually_prime_sympy": true,
+   "fermat_base2_rejects_any": false,
+   "mr_base2_rejects_any": false,
+   "mr_bases_2_3_rejects_any": false,
+   "mr_first5_rejects_any": false,
+   "note": "Every skipped-viable prime factor is a true prime and passes every era-plausible correct test; a period primality test explains a skip only via a nonstandard/buggy implementation, a timeout, or an unfinished proof - none decidable from stored data. The h>1 composite-N Fermat variant is bounded: demanding N itself prime is the strict-tier filter, already in the paper."
+  },
+  "discriminator_876_vs_1842": {
+   "bitlen_N": [
+    256,
+    256
+   ],
+   "cofactor_h": [
+    1,
+    1
+   ],
+   "twist_summary": "Under the negated root representative, none of 876, 78, or the published 1,842 would be viable (twist cofactors 33, 46924, 177).",
+   "note": "Archived quantities do not separate 876 from 1842 on any tested axis (both prime order, h=1, 256-bit, pass Valsorda's reported bit-length rule). Valsorda's second criterion remains unreported in checkable form: NOT TESTABLE, bound restated."
+  },
+  "batch_adjudication": "MECHANICAL RESULT: the (B, last-viable-in-its-batch) family matches 10/10 for every B, and (B=8, first-viable-in-its-batch) also matches 10/10. ADJUDICATION (recorded with the result, per the amendment's reporting rule): (1) last-viable-in-batch is a TAUTOLOGY of the same class as the battery's reverse rule - the enumeration prefix ends at the published candidate, so the published candidate is the last viable of its batch by construction; it carries no explanatory information. (2) first-viable-in-batch at B=8 is a genuine pattern but NOT a mechanism: a batch-then-pick process must still explain why every earlier batch was discarded wholesale; batching relocates the selection question, it does not answer it. Batch-then-pick therefore remains in the heterogeneous/untested class, now with its tautological sub-case closed.",
+  "batch_grid_explains_all10_TAUTOLOGY_REMOVED": [
+   "B8:first_viable_in_its_batch (pattern only - see adjudication)"
+  ]
+ },
+ "corroboration": {
+  "t_P256": 871696354,
+  "seed876_matches_manuscript_footnote": true,
+  "seed876": "50C71A63F911DB7B2F31618ECF609D37154437F9",
+  "seed1842_computed": "C49D360886E704936A6678E1139D26B7819F7E90",
+  "M3_per_seed_invocation": {
+   "window": "+-7 days around t (1,209,601 timestamps), n=1 output of a fresh invocation",
+   "published_seed_found_as_n1": [],
+   "candidate876_seed_found_as_n1": [],
+   "reading": "If the published seed never occurs as the first candidate of any invocation in the window while the stream model places it at position 1842 of the session stream, per-seed invocation gains no support from this window for P-256; the model remains a process the audit cannot see in general (Result III shows the binary tooling did work per-invocation)."
+  },
+  "verdict": "Indexing anchors reproduce from a fresh implementation of the public lrand48 specification and the manuscript's archived seed values: (t,876) and (t,1842) regenerate byte-exactly. The timestamp recovery itself (that t is the session start) has NO source independent of Anthropic's report - corroboration attempt outcome: PARTIAL, downstream-only, exactly the bound the paper already states. The full 1997 x n<=2500 uniqueness scan in the amendment was NOT run (compute-bound: ~10^11 LCG steps in pure Python); the 2^-160 coincidence argument is carried instead, and the deviation is recorded."
+ }
+}

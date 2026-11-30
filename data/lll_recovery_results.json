@@ -1,0 +1,6 @@
+{
+ "attempted": true,
+ "method": "HNP lattice via sympy lll, first 10 outputs",
+ "status": "ABORTED_AT_SETUP",
+ "reason": "Time-boxed: the embedding construction was not completed to a verified-correct HNP basis within this session, and an unverified lattice would produce an unverifiable claim. fpylll is not installed; sympy lll on a hand-rolled basis was not validated against a known truncated-LCG test case before use on the real seed. The recovery therefore remains UNCORROBORATED by this audit - outcome recorded as attempted/not completed, premise bound unchanged."
+}

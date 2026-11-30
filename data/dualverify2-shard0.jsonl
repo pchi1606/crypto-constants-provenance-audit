@@ -1,0 +1,14 @@
+{"run": "prime192v2", "n": 1, "status": "ok", "ellcard": "6277101735386680763835789423220124927128616398448069788528", "verified": false, "ellsea": null, "sea_agree": null, "viable_loose": false}
+{"run": "prime192v2", "n": 2, "status": "ok", "ellcard": "6277101735386680763835789423113347105045540208200891562584", "verified": true, "ellsea": null, "sea_agree": null, "viable_loose": false}
+{"run": "prime192v2", "n": 3, "status": "ok", "ellcard": "6277101735386680763835789423208002439067646791713293132480", "verified": true, "ellsea": null, "sea_agree": null, "viable_loose": false}
+{"run": "prime192v2", "n": 4, "status": "ok", "ellcard": "6277101735386680763835789423143251762071340172641067348236", "verified": true, "ellsea": null, "sea_agree": null, "viable_loose": false}
+{"run": "prime192v2", "n": 5, "status": "ok", "ellcard": "6277101735386680763835789423195938031098045565556350822712", "verified": true, "ellsea": null, "sea_agree": null, "viable_loose": false}
+{"run": "prime192v2", "n": 6, "status": "error"}
+{"run": "prime192v2", "n": 7, "status": "ok", "ellcard": "6277101735386680763835789423298245690472624252034088150312", "verified": true, "ellsea": null, "sea_agree": null, "viable_loose": false}
+{"run": "prime192v2", "n": 8, "status": "error"}
+{"run": "prime192v2", "n": 9, "status": "error"}
+{"run": "prime192v2", "n": 10, "status": "ok", "ellcard": "6277101735386680763835789423307309942972196913990980137638", "verified": true, "ellsea": null, "sea_agree": null, "viable_loose": false}
+{"run": "prime192v2", "n": 11, "status": "error"}
+{"run": "prime192v2", "n": 12, "status": "error"}
+{"run": "prime192v2", "n": 13, "status": "error"}
+{"run": "prime192v2", "n": 14, "status": "ok", "ellcard": "6277101735386680763835789423232333448553550103625232518822", "verified": true, "ellsea": "6277101735386680763835789423232333448553550103625232518822", "sea_agree": true, "viable_loose": true}

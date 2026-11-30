@@ -1,0 +1,23 @@
+{
+ "candidate": 78,
+ "seed": "DE9F9A343DFA8F3B009D335319C20276AD62EEA5",
+ "b": "39913677617348766310093140765356629663987875407871052301968509267203052436835",
+ "N78": "115792089210356248762697446949407573529488654146255459484813647826182573233708",
+ "q": "28948022302589062190674361737351893382372163536563864871203411956545643308427",
+ "q_prime_bpsw": true,
+ "point_log": [
+  {
+   "x": 0,
+   "ann_4q": true,
+   "ann_2q": false,
+   "ann_4": false
+  }
+ ],
+ "exact_order_4q_point_x": 0,
+ "hasse": {
+  "abs_N_minus_p_plus_1": "597489269034854710719983482684524620244",
+  "within_bound": true,
+  "interval_narrower_than_4q": true
+ },
+ "conclusion": "#E = 4q: exact-order-4q point gives 4q | #E; Hasse interval holds exactly one multiple of 4q, namely N78 itself."
+}

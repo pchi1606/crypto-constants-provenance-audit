@@ -1,0 +1,1254 @@
+{
+ "description": "Per-candidate manifest of the viable sets: one row per viable candidate (V_loose) across the ten runs, in stream order. Assembled from the frozen enumeration record by code/make_viable_manifest.py; no order computations are performed by the assembly. Per-candidate orders/cofactors for the picked and strict-tier candidates are in data/battery_results.json (strict_filter) and the skipped candidates' prime factors are certificated in data/primecerts.json (139 distinct prime values).",
+ "source_file": "data/battery_results.json",
+ "source_sha256": "e22b0e09fdd55875d96f68b26b78bf294e7b5e9c3dd0ee2ded7f0fa539b3b0bc",
+ "total_viable_rows": 199,
+ "per_run": {
+  "P-256": {
+   "viable_count": 9,
+   "published_candidate": 1842,
+   "skipped_viable": 8
+  },
+  "P-224": {
+   "viable_count": 58,
+   "published_candidate": 7026,
+   "skipped_viable": 57
+  },
+  "prime239v1": {
+   "viable_count": 13,
+   "published_candidate": 2185,
+   "skipped_viable": 12
+  },
+  "prime239v2": {
+   "viable_count": 14,
+   "published_candidate": 2320,
+   "skipped_viable": 13
+  },
+  "prime239v3": {
+   "viable_count": 21,
+   "published_candidate": 3048,
+   "skipped_viable": 20
+  },
+  "prime192v2": {
+   "viable_count": 39,
+   "published_candidate": 6013,
+   "skipped_viable": 38
+  },
+  "prime192v3": {
+   "viable_count": 29,
+   "published_candidate": 5228,
+   "skipped_viable": 28
+  },
+  "P-192": {
+   "viable_count": 4,
+   "published_candidate": 139,
+   "skipped_viable": 3
+  },
+  "P-521": {
+   "viable_count": 2,
+   "published_candidate": 1136,
+   "skipped_viable": 1
+  },
+  "P-384": {
+   "viable_count": 10,
+   "published_candidate": 2688,
+   "skipped_viable": 9
+  }
+ },
+ "rows": [
+  {
+   "run": "P-256",
+   "candidate": 78,
+   "viable_position": 1,
+   "is_published": false
+  },
+  {
+   "run": "P-256",
+   "candidate": 186,
+   "viable_position": 2,
+   "is_published": false
+  },
+  {
+   "run": "P-256",
+   "candidate": 876,
+   "viable_position": 3,
+   "is_published": false
+  },
+  {
+   "run": "P-256",
+   "candidate": 958,
+   "viable_position": 4,
+   "is_published": false
+  },
+  {
+   "run": "P-256",
+   "candidate": 1052,
+   "viable_position": 5,
+   "is_published": false
+  },
+  {
+   "run": "P-256",
+   "candidate": 1530,
+   "viable_position": 6,
+   "is_published": false
+  },
+  {
+   "run": "P-256",
+   "candidate": 1678,
+   "viable_position": 7,
+   "is_published": false
+  },
+  {
+   "run": "P-256",
+   "candidate": 1813,
+   "viable_position": 8,
+   "is_published": false
+  },
+  {
+   "run": "P-256",
+   "candidate": 1842,
+   "viable_position": 9,
+   "is_published": true
+  },
+  {
+   "run": "P-224",
+   "candidate": 77,
+   "viable_position": 1,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 307,
+   "viable_position": 2,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 308,
+   "viable_position": 3,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 317,
+   "viable_position": 4,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 439,
+   "viable_position": 5,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 540,
+   "viable_position": 6,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 561,
+   "viable_position": 7,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 776,
+   "viable_position": 8,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 777,
+   "viable_position": 9,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 952,
+   "viable_position": 10,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 1043,
+   "viable_position": 11,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 1485,
+   "viable_position": 12,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 1562,
+   "viable_position": 13,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 1624,
+   "viable_position": 14,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 2068,
+   "viable_position": 15,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 2232,
+   "viable_position": 16,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 2277,
+   "viable_position": 17,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 2328,
+   "viable_position": 18,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 2357,
+   "viable_position": 19,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 2653,
+   "viable_position": 20,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 2740,
+   "viable_position": 21,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 2767,
+   "viable_position": 22,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 2850,
+   "viable_position": 23,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 2938,
+   "viable_position": 24,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 2954,
+   "viable_position": 25,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 3167,
+   "viable_position": 26,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 3191,
+   "viable_position": 27,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 3199,
+   "viable_position": 28,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 3237,
+   "viable_position": 29,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 3407,
+   "viable_position": 30,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 3464,
+   "viable_position": 31,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 3593,
+   "viable_position": 32,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 3973,
+   "viable_position": 33,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 4220,
+   "viable_position": 34,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 4603,
+   "viable_position": 35,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 4731,
+   "viable_position": 36,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 4791,
+   "viable_position": 37,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 4862,
+   "viable_position": 38,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 4881,
+   "viable_position": 39,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 5199,
+   "viable_position": 40,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 5243,
+   "viable_position": 41,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 5248,
+   "viable_position": 42,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 5454,
+   "viable_position": 43,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 5487,
+   "viable_position": 44,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 5735,
+   "viable_position": 45,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 5736,
+   "viable_position": 46,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 5829,
+   "viable_position": 47,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 5861,
+   "viable_position": 48,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 5952,
+   "viable_position": 49,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 6416,
+   "viable_position": 50,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 6630,
+   "viable_position": 51,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 6634,
+   "viable_position": 52,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 6754,
+   "viable_position": 53,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 6799,
+   "viable_position": 54,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 6827,
+   "viable_position": 55,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 6956,
+   "viable_position": 56,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 7008,
+   "viable_position": 57,
+   "is_published": false
+  },
+  {
+   "run": "P-224",
+   "candidate": 7026,
+   "viable_position": 58,
+   "is_published": true
+  },
+  {
+   "run": "prime239v1",
+   "candidate": 6,
+   "viable_position": 1,
+   "is_published": false
+  },
+  {
+   "run": "prime239v1",
+   "candidate": 36,
+   "viable_position": 2,
+   "is_published": false
+  },
+  {
+   "run": "prime239v1",
+   "candidate": 190,
+   "viable_position": 3,
+   "is_published": false
+  },
+  {
+   "run": "prime239v1",
+   "candidate": 202,
+   "viable_position": 4,
+   "is_published": false
+  },
+  {
+   "run": "prime239v1",
+   "candidate": 698,
+   "viable_position": 5,
+   "is_published": false
+  },
+  {
+   "run": "prime239v1",
+   "candidate": 837,
+   "viable_position": 6,
+   "is_published": false
+  },
+  {
+   "run": "prime239v1",
+   "candidate": 1032,
+   "viable_position": 7,
+   "is_published": false
+  },
+  {
+   "run": "prime239v1",
+   "candidate": 1101,
+   "viable_position": 8,
+   "is_published": false
+  },
+  {
+   "run": "prime239v1",
+   "candidate": 1160,
+   "viable_position": 9,
+   "is_published": false
+  },
+  {
+   "run": "prime239v1",
+   "candidate": 1418,
+   "viable_position": 10,
+   "is_published": false
+  },
+  {
+   "run": "prime239v1",
+   "candidate": 1562,
+   "viable_position": 11,
+   "is_published": false
+  },
+  {
+   "run": "prime239v1",
+   "candidate": 1918,
+   "viable_position": 12,
+   "is_published": false
+  },
+  {
+   "run": "prime239v1",
+   "candidate": 2185,
+   "viable_position": 13,
+   "is_published": true
+  },
+  {
+   "run": "prime239v2",
+   "candidate": 6,
+   "viable_position": 1,
+   "is_published": false
+  },
+  {
+   "run": "prime239v2",
+   "candidate": 36,
+   "viable_position": 2,
+   "is_published": false
+  },
+  {
+   "run": "prime239v2",
+   "candidate": 190,
+   "viable_position": 3,
+   "is_published": false
+  },
+  {
+   "run": "prime239v2",
+   "candidate": 202,
+   "viable_position": 4,
+   "is_published": false
+  },
+  {
+   "run": "prime239v2",
+   "candidate": 698,
+   "viable_position": 5,
+   "is_published": false
+  },
+  {
+   "run": "prime239v2",
+   "candidate": 837,
+   "viable_position": 6,
+   "is_published": false
+  },
+  {
+   "run": "prime239v2",
+   "candidate": 1032,
+   "viable_position": 7,
+   "is_published": false
+  },
+  {
+   "run": "prime239v2",
+   "candidate": 1101,
+   "viable_position": 8,
+   "is_published": false
+  },
+  {
+   "run": "prime239v2",
+   "candidate": 1160,
+   "viable_position": 9,
+   "is_published": false
+  },
+  {
+   "run": "prime239v2",
+   "candidate": 1418,
+   "viable_position": 10,
+   "is_published": false
+  },
+  {
+   "run": "prime239v2",
+   "candidate": 1562,
+   "viable_position": 11,
+   "is_published": false
+  },
+  {
+   "run": "prime239v2",
+   "candidate": 1918,
+   "viable_position": 12,
+   "is_published": false
+  },
+  {
+   "run": "prime239v2",
+   "candidate": 2185,
+   "viable_position": 13,
+   "is_published": false
+  },
+  {
+   "run": "prime239v2",
+   "candidate": 2320,
+   "viable_position": 14,
+   "is_published": true
+  },
+  {
+   "run": "prime239v3",
+   "candidate": 6,
+   "viable_position": 1,
+   "is_published": false
+  },
+  {
+   "run": "prime239v3",
+   "candidate": 36,
+   "viable_position": 2,
+   "is_published": false
+  },
+  {
+   "run": "prime239v3",
+   "candidate": 190,
+   "viable_position": 3,
+   "is_published": false
+  },
+  {
+   "run": "prime239v3",
+   "candidate": 202,
+   "viable_position": 4,
+   "is_published": false
+  },
+  {
+   "run": "prime239v3",
+   "candidate": 698,
+   "viable_position": 5,
+   "is_published": false
+  },
+  {
+   "run": "prime239v3",
+   "candidate": 837,
+   "viable_position": 6,
+   "is_published": false
+  },
+  {
+   "run": "prime239v3",
+   "candidate": 1032,
+   "viable_position": 7,
+   "is_published": false
+  },
+  {
+   "run": "prime239v3",
+   "candidate": 1101,
+   "viable_position": 8,
+   "is_published": false
+  },
+  {
+   "run": "prime239v3",
+   "candidate": 1160,
+   "viable_position": 9,
+   "is_published": false
+  },
+  {
+   "run": "prime239v3",
+   "candidate": 1418,
+   "viable_position": 10,
+   "is_published": false
+  },
+  {
+   "run": "prime239v3",
+   "candidate": 1562,
+   "viable_position": 11,
+   "is_published": false
+  },
+  {
+   "run": "prime239v3",
+   "candidate": 1918,
+   "viable_position": 12,
+   "is_published": false
+  },
+  {
+   "run": "prime239v3",
+   "candidate": 2185,
+   "viable_position": 13,
+   "is_published": false
+  },
+  {
+   "run": "prime239v3",
+   "candidate": 2320,
+   "viable_position": 14,
+   "is_published": false
+  },
+  {
+   "run": "prime239v3",
+   "candidate": 2491,
+   "viable_position": 15,
+   "is_published": false
+  },
+  {
+   "run": "prime239v3",
+   "candidate": 2554,
+   "viable_position": 16,
+   "is_published": false
+  },
+  {
+   "run": "prime239v3",
+   "candidate": 2564,
+   "viable_position": 17,
+   "is_published": false
+  },
+  {
+   "run": "prime239v3",
+   "candidate": 2682,
+   "viable_position": 18,
+   "is_published": false
+  },
+  {
+   "run": "prime239v3",
+   "candidate": 2827,
+   "viable_position": 19,
+   "is_published": false
+  },
+  {
+   "run": "prime239v3",
+   "candidate": 2863,
+   "viable_position": 20,
+   "is_published": false
+  },
+  {
+   "run": "prime239v3",
+   "candidate": 3048,
+   "viable_position": 21,
+   "is_published": true
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 14,
+   "viable_position": 1,
+   "is_published": false
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 21,
+   "viable_position": 2,
+   "is_published": false
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 29,
+   "viable_position": 3,
+   "is_published": false
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 139,
+   "viable_position": 4,
+   "is_published": false
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 755,
+   "viable_position": 5,
+   "is_published": false
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 797,
+   "viable_position": 6,
+   "is_published": false
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 1006,
+   "viable_position": 7,
+   "is_published": false
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 1308,
+   "viable_position": 8,
+   "is_published": false
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 1372,
+   "viable_position": 9,
+   "is_published": false
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 1458,
+   "viable_position": 10,
+   "is_published": false
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 1482,
+   "viable_position": 11,
+   "is_published": false
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 1505,
+   "viable_position": 12,
+   "is_published": false
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 1753,
+   "viable_position": 13,
+   "is_published": false
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 1917,
+   "viable_position": 14,
+   "is_published": false
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 1947,
+   "viable_position": 15,
+   "is_published": false
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 2198,
+   "viable_position": 16,
+   "is_published": false
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 2460,
+   "viable_position": 17,
+   "is_published": false
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 2638,
+   "viable_position": 18,
+   "is_published": false
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 2678,
+   "viable_position": 19,
+   "is_published": false
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 2771,
+   "viable_position": 20,
+   "is_published": false
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 2823,
+   "viable_position": 21,
+   "is_published": false
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 2990,
+   "viable_position": 22,
+   "is_published": false
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 2991,
+   "viable_position": 23,
+   "is_published": false
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 2996,
+   "viable_position": 24,
+   "is_published": false
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 3117,
+   "viable_position": 25,
+   "is_published": false
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 3632,
+   "viable_position": 26,
+   "is_published": false
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 3667,
+   "viable_position": 27,
+   "is_published": false
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 4070,
+   "viable_position": 28,
+   "is_published": false
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 5228,
+   "viable_position": 29,
+   "is_published": false
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 5242,
+   "viable_position": 30,
+   "is_published": false
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 5405,
+   "viable_position": 31,
+   "is_published": false
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 5656,
+   "viable_position": 32,
+   "is_published": false
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 5674,
+   "viable_position": 33,
+   "is_published": false
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 5701,
+   "viable_position": 34,
+   "is_published": false
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 5764,
+   "viable_position": 35,
+   "is_published": false
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 5841,
+   "viable_position": 36,
+   "is_published": false
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 5964,
+   "viable_position": 37,
+   "is_published": false
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 6005,
+   "viable_position": 38,
+   "is_published": false
+  },
+  {
+   "run": "prime192v2",
+   "candidate": 6013,
+   "viable_position": 39,
+   "is_published": true
+  },
+  {
+   "run": "prime192v3",
+   "candidate": 14,
+   "viable_position": 1,
+   "is_published": false
+  },
+  {
+   "run": "prime192v3",
+   "candidate": 21,
+   "viable_position": 2,
+   "is_published": false
+  },
+  {
+   "run": "prime192v3",
+   "candidate": 29,
+   "viable_position": 3,
+   "is_published": false
+  },
+  {
+   "run": "prime192v3",
+   "candidate": 139,
+   "viable_position": 4,
+   "is_published": false
+  },
+  {
+   "run": "prime192v3",
+   "candidate": 755,
+   "viable_position": 5,
+   "is_published": false
+  },
+  {
+   "run": "prime192v3",
+   "candidate": 797,
+   "viable_position": 6,
+   "is_published": false
+  },
+  {
+   "run": "prime192v3",
+   "candidate": 1006,
+   "viable_position": 7,
+   "is_published": false
+  },
+  {
+   "run": "prime192v3",
+   "candidate": 1308,
+   "viable_position": 8,
+   "is_published": false
+  },
+  {
+   "run": "prime192v3",
+   "candidate": 1372,
+   "viable_position": 9,
+   "is_published": false
+  },
+  {
+   "run": "prime192v3",
+   "candidate": 1458,
+   "viable_position": 10,
+   "is_published": false
+  },
+  {
+   "run": "prime192v3",
+   "candidate": 1482,
+   "viable_position": 11,
+   "is_published": false
+  },
+  {
+   "run": "prime192v3",
+   "candidate": 1505,
+   "viable_position": 12,
+   "is_published": false
+  },
+  {
+   "run": "prime192v3",
+   "candidate": 1753,
+   "viable_position": 13,
+   "is_published": false
+  },
+  {
+   "run": "prime192v3",
+   "candidate": 1917,
+   "viable_position": 14,
+   "is_published": false
+  },
+  {
+   "run": "prime192v3",
+   "candidate": 1947,
+   "viable_position": 15,
+   "is_published": false
+  },
+  {
+   "run": "prime192v3",
+   "candidate": 2198,
+   "viable_position": 16,
+   "is_published": false
+  },
+  {
+   "run": "prime192v3",
+   "candidate": 2460,
+   "viable_position": 17,
+   "is_published": false
+  },
+  {
+   "run": "prime192v3",
+   "candidate": 2638,
+   "viable_position": 18,
+   "is_published": false
+  },
+  {
+   "run": "prime192v3",
+   "candidate": 2678,
+   "viable_position": 19,
+   "is_published": false
+  },
+  {
+   "run": "prime192v3",
+   "candidate": 2771,
+   "viable_position": 20,
+   "is_published": false
+  },
+  {
+   "run": "prime192v3",
+   "candidate": 2823,
+   "viable_position": 21,
+   "is_published": false
+  },
+  {
+   "run": "prime192v3",
+   "candidate": 2990,
+   "viable_position": 22,
+   "is_published": false
+  },
+  {
+   "run": "prime192v3",
+   "candidate": 2991,
+   "viable_position": 23,
+   "is_published": false
+  },
+  {
+   "run": "prime192v3",
+   "candidate": 2996,
+   "viable_position": 24,
+   "is_published": false
+  },
+  {
+   "run": "prime192v3",
+   "candidate": 3117,
+   "viable_position": 25,
+   "is_published": false
+  },
+  {
+   "run": "prime192v3",
+   "candidate": 3632,
+   "viable_position": 26,
+   "is_published": false
+  },
+  {
+   "run": "prime192v3",
+   "candidate": 3667,
+   "viable_position": 27,
+   "is_published": false
+  },
+  {
+   "run": "prime192v3",
+   "candidate": 4070,
+   "viable_position": 28,
+   "is_published": false
+  },
+  {
+   "run": "prime192v3",
+   "candidate": 5228,
+   "viable_position": 29,
+   "is_published": true
+  },
+  {
+   "run": "P-192",
+   "candidate": 14,
+   "viable_position": 1,
+   "is_published": false
+  },
+  {
+   "run": "P-192",
+   "candidate": 21,
+   "viable_position": 2,
+   "is_published": false
+  },
+  {
+   "run": "P-192",
+   "candidate": 29,
+   "viable_position": 3,
+   "is_published": false
+  },
+  {
+   "run": "P-192",
+   "candidate": 139,
+   "viable_position": 4,
+   "is_published": true
+  },
+  {
+   "run": "P-521",
+   "candidate": 242,
+   "viable_position": 1,
+   "is_published": false
+  },
+  {
+   "run": "P-521",
+   "candidate": 1136,
+   "viable_position": 2,
+   "is_published": true
+  },
+  {
+   "run": "P-384",
+   "candidate": 325,
+   "viable_position": 1,
+   "is_published": false
+  },
+  {
+   "run": "P-384",
+   "candidate": 477,
+   "viable_position": 2,
+   "is_published": false
+  },
+  {
+   "run": "P-384",
+   "candidate": 841,
+   "viable_position": 3,
+   "is_published": false
+  },
+  {
+   "run": "P-384",
+   "candidate": 1277,
+   "viable_position": 4,
+   "is_published": false
+  },
+  {
+   "run": "P-384",
+   "candidate": 1497,
+   "viable_position": 5,
+   "is_published": false
+  },
+  {
+   "run": "P-384",
+   "candidate": 1591,
+   "viable_position": 6,
+   "is_published": false
+  },
+  {
+   "run": "P-384",
+   "candidate": 1626,
+   "viable_position": 7,
+   "is_published": false
+  },
+  {
+   "run": "P-384",
+   "candidate": 2071,
+   "viable_position": 8,
+   "is_published": false
+  },
+  {
+   "run": "P-384",
+   "candidate": 2462,
+   "viable_position": 9,
+   "is_published": false
+  },
+  {
+   "run": "P-384",
+   "candidate": 2688,
+   "viable_position": 10,
+   "is_published": true
+  }
+ ]
+}

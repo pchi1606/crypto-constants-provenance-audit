@@ -1,0 +1,22 @@
+{
+ "hash_chain": {
+  "A": null,
+  "B": null
+ },
+ "seed||i32": {
+  "A": null,
+  "B": null
+ },
+ "seed||i8": {
+  "A": null,
+  "B": null
+ },
+ "i8||seed": {
+  "A": null,
+  "B": null
+ },
+ "seed+i": {
+  "A": null,
+  "B": null
+ }
+}

@@ -1,0 +1,5 @@
+{"run": "P-384", "n": 1206, "class": "no-curve"}
+{"run": "P-256", "n": 1244, "class": "no-curve"}
+{"run": "P-256", "n": 1542, "class": "no-curve"}
+{"run": "P-384", "n": 2512, "class": "no-curve"}
+{"run": "P-384", "n": 2051, "class": "timeout"}

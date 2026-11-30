@@ -1,0 +1,29 @@
+{
+ "p256_stream_search": {
+  "A_offset": 1941,
+  "B_offset": 1942,
+  "searched": "0..5000"
+ },
+ "p256_predicates": {
+  "B_is_square_mod_p": false,
+  "disc_nonzero": true,
+  "A_quartic_condition": true
+ },
+ "overlap": {
+  "A_mod_2^96": "26DC5C6CE94A4B44F330B5D9",
+  "B_shifted_160": "26DC5C6CE94A4B44F330B5D9",
+  "equal": true
+ },
+ "G_check": {
+  "k_seed_offset": 1943,
+  "smallest_x": 1,
+  "Gx_match": true,
+  "Gy_match": true
+ },
+ "steps1_8_only": {
+  "first_A_offset": 0,
+  "first_A_is_published": false,
+  "first_B_offset": 1,
+  "first_B_is_published": false
+ }
+}

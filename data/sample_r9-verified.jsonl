@@ -1,0 +1,13 @@
+{"run": "P-192", "n": 54, "annihilation_ok": true, "deficient": [2], "viable_flip": false, "sea_agree": null}
+{"run": "prime192v2", "n": 735, "annihilation_ok": true, "deficient": [], "viable_flip": false, "sea_agree": null}
+{"run": "prime192v3", "n": 2426, "annihilation_ok": true, "deficient": [], "viable_flip": false, "sea_agree": null}
+{"run": "prime192v3", "n": 761, "annihilation_ok": true, "deficient": [2], "viable_flip": false, "sea_agree": null}
+{"run": "prime192v2", "n": 3457, "annihilation_ok": true, "deficient": [], "viable_flip": false, "sea_agree": null}
+{"run": "prime192v2", "n": 737, "annihilation_ok": true, "deficient": [], "viable_flip": false, "sea_agree": null}
+{"run": "prime192v3", "n": 2745, "annihilation_ok": true, "deficient": [], "viable_flip": false, "sea_agree": null}
+{"run": "prime192v3", "n": 381, "annihilation_ok": true, "deficient": [], "viable_flip": false, "sea_agree": null}
+{"run": "prime192v2", "n": 5137, "annihilation_ok": true, "deficient": [], "viable_flip": false, "sea_agree": null}
+{"run": "prime239v1", "n": 1969, "annihilation_ok": true, "deficient": [], "viable_flip": false, "sea_agree": null}
+{"run": "P-224", "n": 2544, "annihilation_ok": true, "deficient": [], "viable_flip": false, "sea_agree": null}
+{"run": "P-224", "n": 1125, "annihilation_ok": true, "deficient": [], "viable_flip": false, "sea_agree": null}
+{"run": "P-224", "n": 6964, "annihilation_ok": true, "deficient": [], "viable_flip": false, "sea_agree": null}

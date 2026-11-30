@@ -1,0 +1,51 @@
+{
+ "160": {
+  "A_match": false,
+  "B_match_increments_0_60": false,
+  "G_on_published_curve": true,
+  "q_times_G_is_infinity": true,
+  "overlap_hex_digits": 0
+ },
+ "192": {
+  "A_match": false,
+  "B_match_increments_0_60": false,
+  "G_on_published_curve": true,
+  "q_times_G_is_infinity": true,
+  "overlap_hex_digits": 0
+ },
+ "224": {
+  "A_match": false,
+  "B_match_increments_0_60": false,
+  "G_on_published_curve": true,
+  "q_times_G_is_infinity": true,
+  "overlap_hex_digits": 0
+ },
+ "256": {
+  "A_match": false,
+  "B_match_increments_0_60": false,
+  "G_on_published_curve": true,
+  "q_times_G_is_infinity": true,
+  "overlap_hex_digits": 24
+ },
+ "320": {
+  "A_match": false,
+  "B_match_increments_0_60": false,
+  "G_on_published_curve": true,
+  "q_times_G_is_infinity": true,
+  "overlap_hex_digits": 0
+ },
+ "384": {
+  "A_match": false,
+  "B_match_increments_0_60": false,
+  "G_on_published_curve": true,
+  "q_times_G_is_infinity": true,
+  "overlap_hex_digits": 16
+ },
+ "512": {
+  "A_match": false,
+  "B_match_increments_0_60": false,
+  "G_on_published_curve": true,
+  "q_times_G_is_infinity": true,
+  "overlap_hex_digits": 88
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "synthetic": {
+  "t": 880000000,
+  "n": 25,
+  "recovered": true,
+  "walkback_state_form_ok": true
+ },
+ "real": {
+  "recovered": true,
+  "walkback_initial_state": "0x33f507e2330e",
+  "t_recovered": 871696354,
+  "low16_is_0x330E": true,
+  "t_matches_premise_871696354": true
+ },
+ "walkback_steps": 36821
+}

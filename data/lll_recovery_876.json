@@ -1,0 +1,8 @@
+{
+ "seed876_recovered": true,
+ "walkback_initial_state": "0x33f507e2330e",
+ "same_initial_state_as_1842_run": true,
+ "t": 871696354,
+ "low16_is_0x330E": true,
+ "walkback_steps": 17501
+}

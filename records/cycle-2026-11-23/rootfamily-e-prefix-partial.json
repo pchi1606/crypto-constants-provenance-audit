@@ -1,0 +1,1676 @@
+{
+ "sublimb": "e",
+ "status": "PARTIAL OUTPUT \u2014 sub-limb NOT COMPLETED (cost exceeds cap 1.5 CPU-h; sample-based estimate 2.4 CPU-h)",
+ "campaign": "canonical-root-family enumeration, P-256 prefix candidates 1-1842 under smaller-of-{r, p-r} and even-root routines",
+ "coverage_at_deposit": {
+  "candidates_covered": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83
+  ],
+  "pairs": 166
+ },
+ "positive_result": {
+  "routine": "smaller-of-{r, p-r}",
+  "candidate": 81,
+  "ellcard_order": "115792089210356248762697446949407573530244106102691826418251659243590565394777",
+  "h": 1,
+  "order_is_prime": true,
+  "order_ne_p": true,
+  "embedding_degree_k": "28948022302589062190674361737351893382561026525672956604562914810897641348694",
+  "k_gt_20": true,
+  "v_strict": true,
+  "anchored_routine_contrast": "candidate 81 under the uniform anchored root (= its even root) has order 115792089210356248762697446949407573529928180727888801972815603374143630313127 and is non-viable (banked recount P-256 row 81)",
+  "plan_template_filled": "Under the smaller-of-{r, p-r} routine, candidate 81 precedes candidate 876 as a viable candidate in the P-256 prefix; the refutation as printed therefore holds under the uniform anchored-root model and does not extend to the smaller-of-{r, p-r} routine."
+ },
+ "pairs": [
+  {
+   "run": "P-256",
+   "n": 1,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 1,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 2,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 2,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 3,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530379440371975782052317400062988046003472",
+   "viable_loose": false,
+   "h_small": 16,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 3,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530379440371975782052317400062988046003472",
+   "viable_loose": false,
+   "h_small": 16,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 4,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573529883941908697287371497817188365822094108",
+   "viable_loose": false,
+   "h_small": 604,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 4,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530288344921883341019569445429368373613796",
+   "viable_loose": false,
+   "h_small": 266424609964,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 5,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530286389066264901391817036829017302190217",
+   "viable_loose": false,
+   "h_small": 50507,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 5,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573529885897764315726999250225788716893517687",
+   "viable_loose": false,
+   "h_small": 3,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 6,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 6,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 7,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 7,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 8,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530620894600150362605621626946118688449096",
+   "viable_loose": false,
+   "h_small": 216662944187340952,
+   "remainder_prime": true,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 8,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573529551392230430265785445635671615507258808",
+   "viable_loose": false,
+   "h_small": 820987239847992,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 9,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530590893216284816241039734916560883587024",
+   "viable_loose": false,
+   "h_small": 24864528,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 9,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573529581393614295812150027527701173312120880",
+   "viable_loose": false,
+   "h_small": 99261522320,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 10,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530557259001134202244474558591907639190950",
+   "viable_loose": false,
+   "h_small": 2026350,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 10,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573529615027829446426146592704025826556516954",
+   "viable_loose": false,
+   "h_small": 56689338718,
+   "remainder_prime": true,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 11,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 11,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 12,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573529548615529401959194848461660913049994437",
+   "viable_loose": false,
+   "h_small": 585854921,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 12,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573529548615529401959194848461660913049994437",
+   "viable_loose": false,
+   "h_small": 585854921,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 13,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530675263609899536528919883378920254978527",
+   "viable_loose": false,
+   "h_small": 531373,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 13,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573529497023220681091862147379238813940729377",
+   "viable_loose": false,
+   "h_small": 143417,
+   "remainder_prime": true,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 14,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573529565050590488009268090508534154076146471",
+   "viable_loose": false,
+   "h_small": 57,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 14,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530607236240092619122976754083580119561433",
+   "viable_loose": false,
+   "h_small": 16423,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 15,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530688959965308052312837638060786682708260",
+   "viable_loose": false,
+   "h_small": 103895954660,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 15,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530688959965308052312837638060786682708260",
+   "viable_loose": false,
+   "h_small": 103895954660,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 16,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 16,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 17,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 17,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 18,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530096995682242628323567783016939320322487",
+   "viable_loose": false,
+   "h_small": 8869480709771,
+   "remainder_prime": true,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 18,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530096995682242628323567783016939320322487",
+   "viable_loose": false,
+   "h_small": 8869480709771,
+   "remainder_prime": true,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 19,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 19,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 20,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 20,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 21,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 21,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 22,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 22,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 23,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530191833213454773404225746180096771090650",
+   "viable_loose": false,
+   "h_small": 7150,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 23,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530191833213454773404225746180096771090650",
+   "viable_loose": false,
+   "h_small": 7150,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 24,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 24,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 25,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 25,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 26,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 26,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 27,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 27,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 28,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530729300917114188786463129964077060759839",
+   "viable_loose": false,
+   "h_small": 33569,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 28,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573529442985913466439604604132653657134948065",
+   "viable_loose": false,
+   "h_small": 5745,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 29,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573529780233413955434178112615072299482139731",
+   "viable_loose": false,
+   "h_small": 393,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 29,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530392053416625194212954647545434713568173",
+   "viable_loose": false,
+   "h_small": 457674607,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 30,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 30,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 31,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 31,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 32,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 32,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 33,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530504619040757362450406548777040296526644",
+   "viable_loose": false,
+   "h_small": 1292,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 33,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573529667667789823265940660713840693899181260",
+   "viable_loose": false,
+   "h_small": 43331660,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 34,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530197399948469333709051256281052797610964",
+   "viable_loose": false,
+   "h_small": 168663666708,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 34,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573529974886882111294682016006336681398096940",
+   "viable_loose": false,
+   "h_small": 67926140,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 35,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530008282752810926761119434816582966503543",
+   "viable_loose": false,
+   "h_small": 71537,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 35,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530008282752810926761119434816582966503543",
+   "viable_loose": false,
+   "h_small": 71537,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 36,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 36,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 37,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530187138536729345737292142907992627836491",
+   "viable_loose": false,
+   "h_small": 1119059,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 37,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573529985148293851282653775119709741567871413",
+   "viable_loose": false,
+   "h_small": 3034096757,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 38,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 38,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 39,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530238544380497584975640341406656328812886",
+   "viable_loose": false,
+   "h_small": 6,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 39,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573529933742450083043415426921211077866895018",
+   "viable_loose": false,
+   "h_small": 3969418795786,
+   "remainder_prime": true,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 40,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 40,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 41,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 41,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 42,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573529876024139634372612600117834151001173703",
+   "viable_loose": false,
+   "h_small": 191462050041,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 42,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530296262690946255778467144783583194534201",
+   "viable_loose": false,
+   "h_small": 13,
+   "remainder_prime": true,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 43,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 43,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 44,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530549266318643548384574516740765583929518",
+   "viable_loose": false,
+   "h_small": 7198,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 44,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573529623020511937080006492745876968611778386",
+   "viable_loose": false,
+   "h_small": 320946,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 45,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 45,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 46,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 46,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 47,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 47,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 48,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530426735835519421717762686559264615120374",
+   "viable_loose": false,
+   "h_small": 5896898,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 48,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573529745550995061206673304576058469580587530",
+   "viable_loose": false,
+   "h_small": 2351370,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 49,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573529648550379199798954477686826513287477626",
+   "viable_loose": false,
+   "h_small": 386131974,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 49,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530523736451380829436589575791220908230278",
+   "viable_loose": false,
+   "h_small": 3126631762,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 50,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530158001885383781778048625644603101571820",
+   "viable_loose": false,
+   "h_small": 20,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 50,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530014284945196846613018636973131094136084",
+   "viable_loose": false,
+   "h_small": 62523171932,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 51,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530091292895904721707106820318216464683724",
+   "viable_loose": false,
+   "h_small": 1527676,
+   "remainder_prime": true,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 51,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530091292895904721707106820318216464683724",
+   "viable_loose": false,
+   "h_small": 1527676,
+   "remainder_prime": true,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 52,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530426263007005313170155858078354054026976",
+   "viable_loose": false,
+   "h_small": 2241376,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 52,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573529746023823575315220911404539380141680928",
+   "viable_loose": false,
+   "h_small": 38688,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 53,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573529662263202127609096169527152508399992380",
+   "viable_loose": false,
+   "h_small": 2695494780,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 53,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573529662263202127609096169527152508399992380",
+   "viable_loose": false,
+   "h_small": 2695494780,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 54,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 54,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 55,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 55,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 56,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530696556999125783788816903378639718013442",
+   "viable_loose": false,
+   "h_small": 2,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 56,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573529475729831454844602250359239094477694462",
+   "viable_loose": false,
+   "h_small": 359871814754,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 57,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 57,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 58,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573529532561381131792811325644567786990046538",
+   "viable_loose": false,
+   "h_small": 182,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 58,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573529532561381131792811325644567786990046538",
+   "viable_loose": false,
+   "h_small": 182,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 59,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 59,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 60,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 60,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 61,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 61,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 62,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 62,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 63,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530271283843790448995290845222383661740704",
+   "viable_loose": false,
+   "h_small": 312755006514848,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 63,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530271283843790448995290845222383661740704",
+   "viable_loose": false,
+   "h_small": 312755006514848,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 64,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530242455829271376988851474974171091378472",
+   "viable_loose": false,
+   "h_small": 75656,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 64,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530242455829271376988851474974171091378472",
+   "viable_loose": false,
+   "h_small": 75656,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 65,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 65,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 66,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 66,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 67,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 67,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 68,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573529841619071358216601495732262858420068461",
+   "viable_loose": false,
+   "h_small": 1901,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 68,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530330667759222411789571530354875775639443",
+   "viable_loose": false,
+   "h_small": 13281,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 69,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573529956408473181265961984118276839366899325",
+   "viable_loose": false,
+   "h_small": 3391477193838225,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 69,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573529956408473181265961984118276839366899325",
+   "viable_loose": false,
+   "h_small": 3391477193838225,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 70,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 70,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 71,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 71,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 72,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 72,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 73,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530117006242605410900464376123589576019136",
+   "viable_loose": false,
+   "h_small": 3704438592,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 73,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530055280587975217490602886494144619688768",
+   "viable_loose": false,
+   "h_small": 94784,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 74,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 74,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 75,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530335428028306489415952650887674119429658",
+   "viable_loose": false,
+   "h_small": 1694948654,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 75,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573529836858802274138975114611730060076278246",
+   "viable_loose": false,
+   "h_small": 2228672922,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 76,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 76,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 77,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573529424515442165230615131363491439912504695",
+   "viable_loose": false,
+   "h_small": 51272565,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 77,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573529424515442165230615131363491439912504695",
+   "viable_loose": false,
+   "h_small": 51272565,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 78,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573529488654146255459484813647826182573233708",
+   "viable_loose": true,
+   "h_small": 4,
+   "remainder_prime": true,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 78,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530683632684325168906253614791551622474196",
+   "viable_loose": false,
+   "h_small": 46924,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 79,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573529762827944665387791135989937594745144472",
+   "viable_loose": false,
+   "h_small": 5784,
+   "remainder_prime": true,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 79,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573529762827944665387791135989937594745144472",
+   "viable_loose": false,
+   "h_small": 5784,
+   "remainder_prime": true,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 80,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573529958192774663907157448556396639289829673",
+   "viable_loose": false,
+   "h_small": 53,
+   "remainder_prime": true,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 80,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530214094055916721233618706221094905878231",
+   "viable_loose": false,
+   "h_small": 10197377019,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 81,
+   "routine": "smaller",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573530244106102691826418251659243590565394777",
+   "viable_loose": true,
+   "h_small": 1,
+   "remainder_prime": true,
+   "strict_prime_order": true
+  },
+  {
+   "run": "P-256",
+   "n": 81,
+   "routine": "even",
+   "status": "ok",
+   "ellcard": "115792089210356248762697446949407573529928180727888801972815603374143630313127",
+   "viable_loose": false,
+   "h_small": 110517,
+   "remainder_prime": false,
+   "strict_prime_order": false
+  },
+  {
+   "run": "P-256",
+   "n": 82,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 82,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 83,
+   "routine": "smaller",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  },
+  {
+   "run": "P-256",
+   "n": 83,
+   "routine": "even",
+   "status": "derivation-failure",
+   "ellcard": null,
+   "viable_loose": null
+  }
+ ]
+}
