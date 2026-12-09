@@ -1,6 +1,6 @@
 # Frozen protocol and recomputation records
 
-Author: Prabhu Rangaraju.
+Author: pchi1606.
 
 This repository holds the frozen protocol and the recomputation records behind the article "Auditing the Provenance of Standardized Cryptographic Constants," a manuscript in preparation for IEEE Transactions on Dependable and Secure Computing.
 
